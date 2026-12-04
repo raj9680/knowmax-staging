@@ -14,6 +14,16 @@ get_header( 'rev' );
 $km = esc_url( get_template_directory_uri() . '/assets' );
 ?>
 <style id="industry-communications-rev-css">
+/* Industry heading rules (moved from common-rev.css) */
+.k-head{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;justify-content:flex-start;gap:16px}
+.k-head>:first-child{flex:none}
+.k-head>p{flex:none;max-width:680px;font-size:19px;line-height:1.5}
+.h3x.ph .k-h1{color:#FFFFFF}
+.pfx-h .k-serif{display:block;color:var(--apr-4)}
+.tk2-t .k-btn{margin-top:8px}
+.k-head.st{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:16px}
+.k-head.st>:first-child{flex:none;display:block}
+.k-head.st>p{flex:none;max-width:640px;font-size:19px}
 .kx-pick{position:relative;cursor:pointer}
 .kx-pick input{position:absolute;opacity:0;pointer-events:none}
 .k7 img:not([src$=".svg"])[src*="stock-"]{filter:saturate(.88) contrast(1.03) brightness(1.01)}
