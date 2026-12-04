@@ -36,25 +36,35 @@ curl -fsSL ${AUTH[@]+"${AUTH[@]}"} "$API/tarball/$SHA" -o "$TMP/src.tgz"
 mkdir "$TMP/src"; tar -xzf "$TMP/src.tgz" -C "$TMP/src" --strip-components=1
 
 STAMP=$(date '+%Y%m%d-%H%M%S'); BK="$WORK_DIR/backups/$STAMP"
-added=0; updated=0; skipped=0
+added=0; updated=0; skipped=0; failed=0
 cd "$TMP/src"
 while IFS= read -r -d '' f; do
   rel="${f#./}"
   case "$rel" in README.md|.gitignore|.github/*|deploy/*|backups/*) continue;; esac
   if ! [[ "$rel" =~ $ALLOW ]]; then log "SKIP (not -rev) $rel"; skipped=$((skipped+1)); continue; fi
   dest="$THEME_DIR/$rel"
+  action=ADD
   if [ -f "$dest" ]; then
     [ "$(hash "$f")" = "$(hash "$dest")" ] && continue
     mkdir -p "$BK/$(dirname "$rel")"; cp -p "$dest" "$BK/$rel"
-    updated=$((updated+1)); log "UPDATE $rel"
-  else
-    added=$((added+1)); log "ADD $rel"
+    action=UPDATE
   fi
-  mkdir -p "$(dirname "$dest")"
-  cp "$f" "$dest.tmp-rev" && mv -f "$dest.tmp-rev" "$dest"   # atomic replace
+  # atomic replace; a failed copy is logged and counted, never reported as done
+  if mkdir -p "$(dirname "$dest")" 2>>"$LOG" && cp "$f" "$dest.tmp-rev" 2>>"$LOG" && mv -f "$dest.tmp-rev" "$dest" 2>>"$LOG"; then
+    if [ "$action" = UPDATE ]; then updated=$((updated+1)); else added=$((added+1)); fi
+    log "$action $rel"
+  else
+    rm -f "$dest.tmp-rev" 2>/dev/null || true
+    failed=$((failed+1)); log "FAIL $rel"
+  fi
 done < <(find . -type f -print0)
 
+if [ "$failed" -gt 0 ]; then
+  log "ERROR $SHA added=$added updated=$updated skipped=$skipped failed=$failed (not marked as deployed; the next run tries again)"
+  echo "pull-rev: $failed file(s) failed, see $LOG" >&2
+  exit 1
+fi
 echo "$SHA" > "$WORK_DIR/last-sha"
 log "DONE $SHA added=$added updated=$updated skipped=$skipped"
 # keep only the newest backup sets
-ls -1dt "$WORK_DIR"/backups/*/ 2>/dev/null | tail -n +$((KEEP_BACKUPS+1)) | xargs -r rm -rf
+ls -1dt "$WORK_DIR"/backups/*/ 2>/dev/null | tail -n +$((KEEP_BACKUPS+1)) | xargs -r rm -rf || true
