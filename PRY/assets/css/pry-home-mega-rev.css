@@ -1,0 +1,77 @@
+/* index-1-rev: Solution-page mega menu header on the homepage copy */
+.nx-hd{--ease:cubic-bezier(.2,.7,.2,1);--ink:#0B1533;--ink-rgb:11,21,51;--ink-2:#11204A;--blue:#2B4CF0;--blue-rgb:43,76,240;--blue-d:#1F3BC4;--blue-1:#E8EDFF;--blue-2:#DDE4FF;--blue-3:#C9D4FF;--blue-4:#AEBFFF;--apr:#FF9B6A;--apr-rgb:255,155,106;--apr-1:#FFF1E8;--apr-2:#FFE6D8;--apr-3:#FFD9C4;--apr-4:#FFC2A1;--apr-5:#FFB38A;--apr-line:#F3C9B5;--mint:#35C9A0;--mint-rgb:53,201,160;--mint-0:#E6F6EE;--mint-3:#9FE3C8;--mint-4:#7BE3BF;--body:#46506B;--muted:#7A839C;--line:#E1E5EF;--line-2:#D5DBEE;--dash:#C3CBE6;--wash:#F4F6FB;font-family:Geist,Inter,system-ui,sans-serif;font-size:17px;line-height:1.5;color:var(--ink)}
+.nx-hd .k-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-size:16px;font-weight:600;transition:transform .3s var(--ease),box-shadow .3s}
+.nx-hd .k-btn:hover{transform:translateY(-2px)}
+.nx-hd .k-btn.ink{background:var(--ink);color:#FFFFFF}
+.nx-hd .k-btn.sm{min-height:44px;padding:0 20px;font-size:15px}
+.nx-hd .kmx-a{display:inline-flex;align-items:center;font-size:30px}
+.nx-hd .kmx{display:inline-flex;align-items:center;line-height:1;color:var(--ink)}
+.nx-hd .kmx .ksvg{display:block;overflow:visible;flex:none;height:.68em;width:5.676em}
+.nx-hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);box-shadow:0 1px 0 var(--line)}
+.nx-w{box-sizing:border-box;max-width:1440px;margin:0 auto;padding:0 40px}
+.nx-bar{position:relative;display:flex;align-items:center;gap:36px;height:76px}
+.nx-bar .kmx-a{font-size:26px}
+.nx-top{display:flex;align-items:stretch;gap:2px;height:100%;margin:0;padding:0;list-style:none}
+.nx-it{display:flex;align-items:center}
+.nx-it.nx-sm{position:relative}
+.nx-tb{display:flex;align-items:center;gap:6px;height:44px;padding:0 14px;border:0;border-radius:10px;background:transparent;font:inherit;font-size:16px;font-weight:500;color:var(--ink);cursor:pointer}
+.nx-tb .ksvg{transition:transform .15s}
+.nx-act{margin-left:auto;display:flex;align-items:center;gap:8px}
+.nx-dd{display:none;position:absolute;top:100%}
+.nx-mega{position:fixed;top:76px;left:0;right:0;background:#FFFFFF;box-shadow:0 1px 0 var(--line),0 30px 60px rgba(var(--ink-rgb),.12)}
+.nx-sm .nx-dd{left:0;padding-top:8px}
+.nx-pnl{box-sizing:border-box;border-radius:18px;background:#FFFFFF;box-shadow:0 0 0 1px var(--line),0 24px 50px rgba(var(--ink-rgb),.14);padding:20px;display:flex;flex-direction:column;gap:2px}
+.nx-top .nx-it:hover .nx-dd,.nx-top .nx-it:focus-within .nx-dd{display:block}
+.nx-top .nx-it:hover .nx-tb,.nx-top .nx-it:focus-within .nx-tb{background:var(--blue-1)}
+.nx-top .nx-it:hover .nx-tb .ksvg,.nx-top .nx-it:focus-within .nx-tb .ksvg{transform:rotate(180deg)}
+.nx-pf,.nx-so{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:28px 40px 32px;display:grid;gap:16px}
+.nx-pf{grid-template-columns:.75fr repeat(5,minmax(0,1fr))}
+.nx-so{grid-template-columns:.75fr repeat(2,minmax(0,1fr)) minmax(0,2fr);gap:24px}
+.nx-in{display:flex;flex-direction:column;gap:10px;padding-right:18px;border-right:1px solid var(--line)}
+.nx-in b{font-size:20px;font-weight:600;letter-spacing:-.02em;line-height:1.2;text-wrap:balance}
+.nx-in span{font-size:13.5px;line-height:1.5;color:var(--body);text-wrap:pretty}
+.nx-su{display:flex;flex-direction:column;gap:7px}
+.nx-su>p{margin:0 0 4px;align-self:flex-start;padding:6px 10px;border-radius:8px;font-family:"Geist Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase}
+.k7 .nx-su a{box-sizing:border-box;height:60px;display:flex;flex-direction:column;justify-content:center;padding:8px 11px;border-radius:10px;background:var(--wash);font-size:14px;font-weight:500;line-height:1.25}
+.nx-su a small{display:block;font-size:11.5px;font-weight:400;color:var(--body);margin-top:2px}
+.k7 .nx-su a:hover{background:var(--blue-1);color:var(--ink)}
+.nx-s1>p{background:var(--blue-1);color:var(--blue-d)}
+.nx-s2>p{background:#E3F6EE;color:#0B6B4F}
+.nx-s3>p{background:var(--apr-1);color:#9A4316}
+.nx-s4>p{background:#EEE9FF;color:#5B3FC4}
+.nx-s5>p{background:var(--ink);color:#FFFFFF}
+.nx-so .nx-su{gap:8px}
+.k7 .nx-so .nx-su a{height:44px;flex-direction:row;align-items:center;justify-content:flex-start;padding:0 12px}
+.nx-ig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.nx-pnl h4{margin:12px 0 2px;padding:12px 10px 0;border-top:1px solid #EDF0F6;font-family:"Geist Mono",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.nx-pnl h4:first-child{margin-top:0;padding-top:0;border-top:0}
+.k7 .nx-pnl a{display:block;padding:7px 10px;border-radius:9px;font-size:14.5px;font-weight:400;white-space:nowrap}
+.k7 .nx-pnl a:hover{background:var(--wash)}
+.nx-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.nx-cols>div{display:flex;flex-direction:column;gap:2px}
+.nx-cols>div+div{padding-left:16px;border-left:1px solid #EDF0F6}
+.nx-w-why{width:560px}
+.nx-w-lrn{width:220px}
+.nx-w-co{width:220px}
+.nx-mb{display:none}
+@media (max-width:1100px){
+.nx-top{display:none}
+.nx-mb{display:block;position:relative}
+.nx-mb>summary{list-style:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;background:var(--wash);cursor:pointer}
+.nx-mb summary{list-style:none;cursor:pointer}
+.nx-mb summary::-webkit-details-marker{display:none}
+.nx-mb>div{position:absolute;right:-12px;top:56px;width:min(92vw,420px);max-height:75vh;overflow:auto;box-sizing:border-box;padding:12px;border-radius:18px;background:#FFFFFF;box-shadow:0 0 0 1px var(--line),0 24px 50px rgba(var(--ink-rgb),.16)}
+.nx-mb>div>details{border-top:1px solid #EDF0F6}
+.nx-mb>div>details:first-child{border-top:0}
+.nx-mb>div>details>summary{display:block;padding:14px 10px;font-size:16px;font-weight:600}
+.nx-mb>div>details[open]>summary{color:var(--blue)}
+.k7 .nx-mb>div a{display:block;padding:9px 14px;font-size:15px;font-weight:500}
+.nx-mb h5{margin:14px 14px 4px;font-family:"Geist Mono",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.nx-w{padding:0 20px}
+.nx-bar{gap:16px}
+.nx-bar .kmx-a{font-size:22px}
+}
+@media (max-width:420px){
+.nx-act .k-btn{padding:0 14px;font-size:14px}
+}
+

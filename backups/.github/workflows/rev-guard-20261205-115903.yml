@@ -1,0 +1,21 @@
+# Blocks any push or pull request that adds a theme file without the -rev naming rule.
+name: rev-guard
+on:
+  push:
+  pull_request:
+jobs:
+  check-names:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every theme file must follow the -rev rule
+        run: |
+          bad=$(git ls-files \
+            | grep -v -E '^(README\.md|\.gitignore|\.github/|deploy/|backups/)' \
+            | grep -v -E '^(header-rev\.php|footer-rev\.php|templates/[a-z0-9-]+-rev\.php|PRY/([a-z0-9._-]+/)*[a-z0-9._-]+-rev\.[a-z0-9]+|PRY/index\.html|assets/(css|js|svgs|images|videos)/[a-z0-9._-]+-rev\.[a-z0-9]+)$' || true)
+          if [ -n "$bad" ]; then
+            echo "These files break the -rev naming rule and would not be deployed:"
+            echo "$bad"
+            exit 1
+          fi
+          echo "All theme files follow the -rev rule."
