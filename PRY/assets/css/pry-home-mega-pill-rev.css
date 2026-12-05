@@ -1,0 +1,13 @@
+/* index-1-rev: on scroll the header moves inward into a floating pill (same idea as the homepage header) */
+@supports (animation-timeline: scroll()){
+.nx-hd{height:76px;animation:nxHdClear linear both;animation-timeline:scroll(root);animation-range:0 160px}
+.nx-hd .nx-w{position:relative;max-width:1440px;border-radius:0;animation:nxPill linear both;animation-timeline:scroll(root);animation-range:0 160px}
+.nx-hd .nx-w::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;border:1px solid rgba(255,255,255,0);background-color:rgba(255,255,255,0);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);animation:nxPillBg linear both;animation-timeline:scroll(root);animation-range:40px 160px}
+.nx-hd .nx-bar{animation:nxBar linear both;animation-timeline:scroll(root);animation-range:0 160px}
+.nx-hd .nx-mega{animation:nxMega linear both;animation-timeline:scroll(root);animation-range:0 160px}
+@keyframes nxHdClear{to{background:rgba(255,255,255,0);box-shadow:0 1px 0 rgba(225,229,239,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0)}}
+@keyframes nxPill{to{max-width:min(1120px,calc(100% - 24px));margin-top:10px;border-radius:999px;padding-left:22px;padding-right:8px;box-shadow:0 14px 40px rgba(11,21,51,.16)}}
+@keyframes nxPillBg{to{border-color:rgba(255,255,255,.55);background-color:rgba(255,255,255,.82)}}
+@keyframes nxBar{to{height:56px}}
+@keyframes nxMega{to{top:72px}}
+}
