@@ -1,0 +1,11 @@
+<svg viewBox="0 0 80 240" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><style>.a1{animation:ab3c 15s linear 0s infinite normal both}.a2{animation:ab3k 15s linear 0s infinite normal both}.a3{animation:hvp 2.6s linear 0s infinite normal none}.a4{animation:hvp 2.6s linear -1.2s infinite normal none}@keyframes ab3c { 
+  0%, 33.3% { opacity: 1; }
+  35%, 64% { opacity: 0.4; }
+  66.6%, 100% { opacity: 1; }
+}@keyframes ab3k { 
+  0%, 33.3% { opacity: 0.4; }
+  35%, 100% { opacity: 1; }
+}@keyframes hvp { 
+  0% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -100; }
+}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><g stroke="rgb(195, 203, 230)" stroke-width="1.5" stroke-dasharray="3, 4" vector-effect="non-scaling-stroke" fill="none"><path d="M0 60 C40 60 40 120 80 120" fill="none" stroke="rgb(195, 203, 230)" stroke-width="1.5" stroke-dasharray="3, 4" class="a1" style="transform-origin:0px 0px;transform-box:view-box"></path><path d="M0 180 C40 180 40 120 80 120" fill="none" stroke="rgb(195, 203, 230)" stroke-width="1.5" stroke-dasharray="3, 4" opacity="0.4" class="a2" style="transform-origin:0px 0px;transform-box:view-box"></path></g><path pathLength="100" vector-effect="non-scaling-stroke" d="M0 60 C40 60 40 120 80 120" fill="none" stroke="rgb(53, 201, 160)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5, 95" class="a3" style="transform-origin:0px 0px;transform-box:view-box"></path><path pathLength="100" vector-effect="non-scaling-stroke" d="M0 180 C40 180 40 120 80 120" fill="none" stroke="rgb(43, 76, 240)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5, 95" stroke-dashoffset="-46.1538" class="a4" style="transform-origin:0px 0px;transform-box:view-box"></path></svg>

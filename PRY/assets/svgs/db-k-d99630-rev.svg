@@ -1,0 +1,5 @@
+<svg viewBox="0 0 200 34" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><style>.a1{animation:dbl 8s cubic-bezier(0.2, 0.7, 0.2, 1) 0s infinite normal both}@keyframes dbl { 
+  0% { stroke-dashoffset: 240; }
+  35%, 92% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 240; }
+}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><path d="M2 31 L35 29 L70 25 L105 22 L140 14 L170 9 L198 4" fill="none" stroke="rgb(255, 155, 106)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="240" stroke-dashoffset="240" class="a1" style="transform-origin:0px 0px;transform-box:view-box"></path></svg>

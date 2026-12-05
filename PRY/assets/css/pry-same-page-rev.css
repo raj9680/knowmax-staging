@@ -1,0 +1,91 @@
+/* PRY shared styles: same-page-rev.html */
+:where(img.ksvg){min-width:0;min-height:0}
+body{margin:0}
+a{color:#0A0F2C;text-decoration:none}
+a:hover{color:#1D35E0}
+/* page-specific values */
+.u-012e430.u-012e430{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: clamp(80px, 10vw, 144px) clamp(20px, 5vw, 64px) !important;display: flex !important;flex-direction: column !important;align-items: flex-start !important;gap: 32px !important}
+.u-01a0dd7.u-01a0dd7{margin: 0 !important;flex: 1 1 420px !important;max-width: 640px !important;font-size: clamp(18px, 1.6vw, 23px) !important;line-height: 1.45 !important;color: #FFFFFF !important}
+.u-06165f3.u-06165f3{flex: 1 1 380px !important;display: flex !important;flex-direction: column !important;gap: 16px !important}
+.u-077d6a7.u-077d6a7{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: 22px clamp(20px, 5vw, 64px) !important;display: flex !important;flex-wrap: wrap !important;align-items: center !important;justify-content: space-between !important;gap: 14px 32px !important}
+.u-09806fd.u-09806fd{margin: 0 !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-size: 34px !important;font-weight: 800 !important;line-height: 1 !important;letter-spacing: -0.03em !important}
+.u-0aa7f99.u-0aa7f99{display: inline-flex !important;align-items: center !important;min-height: 56px !important;padding: 0 30px !important;border-radius: 999px !important;background: #E6FF4D !important;color: #0A0F2C !important;font-size: 17px !important;font-weight: 700 !important}
+.u-16d44fc.u-16d44fc{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: 56px clamp(20px, 5vw, 64px) 40px !important;display: flex !important;flex-direction: column !important;gap: 44px !important;font-size: 15px !important}
+.u-19c81d4.u-19c81d4{margin: 0 !important;text-align: center !important;font-size: 13px !important;color: #4A5170 !important}
+.u-2055806.u-2055806{display: flex !important;flex-wrap: wrap !important;align-items: baseline !important;gap: 8px 48px !important;padding: 28px 0 !important;border-top: 2px solid #0A0F2C !important;border-bottom: 2px solid #0A0F2C !important}
+.u-2775551.u-2775551{margin: 0 !important;max-width: 1000px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(44px, 7.4vw, 112px) !important;line-height: 0.92 !important;letter-spacing: -0.04em !important}
+.u-2e34d61.u-2e34d61{margin: 0 !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(36px, 5vw, 72px) !important;line-height: 0.98 !important;letter-spacing: -0.035em !important}
+.u-3654f64.u-3654f64{margin: 0 !important;font-size: 13px !important;font-weight: 700 !important;letter-spacing: 0.08em !important;text-transform: uppercase !important;color: #4A5170 !important}
+.u-36dbc92.u-36dbc92{display: flex !important;flex-wrap: wrap !important;align-items: center !important;gap: 12px 44px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-size: 24px !important;font-weight: 600 !important;letter-spacing: -0.02em !important;color: #4A5170 !important}
+.u-3f4b2ab.u-3f4b2ab{margin: 0 !important;align-self: flex-start !important;max-width: 440px !important;padding: 16px 18px !important;border-radius: 16px 16px 16px 4px !important;background: #FFFFFF !important;font-size: 17px !important;line-height: 1.45 !important}
+.u-40003ec.u-40003ec{font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(64px, 7vw, 104px) !important;line-height: 0.9 !important;letter-spacing: -0.04em !important;color: #E6FF4D !important}
+.u-41d89cf.u-41d89cf{margin: 0 !important;align-self: center !important;text-align: center !important;padding: 8px 18px !important;border-radius: 999px !important;background: #0A0F2C !important;color: #FFFFFF !important;font-size: 14px !important;font-weight: 700 !important}
+.u-44dd223.u-44dd223{margin: 0 !important;max-width: 1100px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(40px, 6.4vw, 96px) !important;line-height: 0.95 !important;letter-spacing: -0.04em !important}
+.u-4a691cc.u-4a691cc{margin: 0 !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-size: clamp(22px, 2.2vw, 28px) !important;font-weight: 600 !important;line-height: 1.2 !important;letter-spacing: -0.02em !important}
+.u-4be4f4d.u-4be4f4d{margin: 0 !important;flex: 1 1 220px !important;display: flex !important;flex-direction: column !important;gap: 8px !important}
+.u-5143d8a.u-5143d8a{display: flex !important;flex-wrap: wrap !important;align-items: baseline !important;gap: 8px 48px !important;padding: 28px 0 !important;border-top: 2px solid #0A0F2C !important}
+.u-53ca805.u-53ca805{margin: 0 !important;flex: 2 1 240px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-size: 26px !important;font-weight: 800 !important;letter-spacing: -0.03em !important}
+.u-54e322a.u-54e322a{flex: 1 1 320px !important;box-sizing: border-box !important;padding: clamp(20px, 2.4vw, 32px) !important;border-radius: 16px !important;background: #F0F2FB !important;display: flex !important;flex-direction: column !important;gap: 16px !important}
+.u-5dd8df7.u-5dd8df7{display: flex !important;flex-wrap: wrap !important;gap: 12px 48px !important;align-items: baseline !important}
+.u-618d483.u-618d483{display: inline-flex !important;align-items: center !important;min-height: 46px !important;padding: 0 22px !important;border-radius: 999px !important;background: #FFFFFF !important;color: #0A0F2C !important;font-size: 15px !important;font-weight: 700 !important}
+.u-6398ebb.u-6398ebb{margin: 0 !important;flex: 1 1 260px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(36px, 4.4vw, 60px) !important;line-height: 1 !important;letter-spacing: -0.035em !important;color: #1D35E0 !important}
+.u-69464d1.u-69464d1{box-sizing: border-box !important;background: #FFFFFF !important;color: #0A0F2C !important;border-radius: 24px !important;padding: clamp(16px, 2.4vw, 28px) !important;display: flex !important;flex-direction: column !important;gap: 20px !important}
+.u-6cb7ada.u-6cb7ada{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: clamp(72px, 8vw, 120px) clamp(20px, 5vw, 64px) !important;display: flex !important;flex-direction: column !important;gap: 24px !important}
+.u-75fdfb1.u-75fdfb1{margin: 0 !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(30px, 3.6vw, 48px) !important;line-height: 1 !important;letter-spacing: -0.035em !important}
+.u-76df5bf.u-76df5bf{display: flex !important;flex-wrap: wrap !important;align-items: center !important;gap: 6px 30px !important;font-size: 16px !important;font-weight: 500 !important}
+.u-783ff61.u-783ff61{margin: 0 !important;font-size: 14px !important;font-weight: 700 !important;letter-spacing: 0.08em !important;text-transform: uppercase !important;color: #C9CFEA !important}
+.u-87e6bc4.u-87e6bc4{margin: 0 !important;padding-top: 24px !important;border-top: 1px solid #333A5C !important;color: #C9CFEA !important}
+.u-909553e.u-909553e{padding: 10px 18px !important;border-radius: 999px !important;background: #0A0F2C !important;border: 2px solid #0A0F2C !important;color: #FFFFFF !important;font-weight: 700 !important;font-size: 15px !important}
+.u-9855401.u-9855401{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: clamp(56px, 7vw, 96px) clamp(20px, 5vw, 64px) !important;display: flex !important;flex-wrap: wrap !important;gap: 36px 80px !important}
+.u-9cd695d.u-9cd695d{background: #FFFFFF !important;color: #0A0F2C !important;font-family: 'DM Sans', system-ui, sans-serif !important;font-size: 17px !important;line-height: 1.5 !important;-webkit-font-smoothing: antialiased !important}
+.u-9d90c06.u-9d90c06{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: clamp(48px, 6vw, 88px) clamp(20px, 5vw, 64px) clamp(56px, 7vw, 96px) !important;display: flex !important;flex-direction: column !important;gap: clamp(40px, 5vw, 64px) !important}
+.u-a2941ce.u-a2941ce{margin: 0 !important;font-size: 14px !important;font-weight: 700 !important;letter-spacing: 0.08em !important;text-transform: uppercase !important}
+.u-a644a0c.u-a644a0c{margin: 0 !important;font-size: 14px !important;font-weight: 700 !important;letter-spacing: 0.06em !important;text-transform: uppercase !important;color: #4A5170 !important}
+.u-aa5f187.u-aa5f187{min-height: 48px !important;padding: 0 20px !important;border-radius: 10px !important;border: 2px solid #0A0F2C !important;background: #0A0F2C !important;color: #FFFFFF !important;font: 700 15px 'DM Sans', system-ui, sans-serif !important;cursor: pointer !important}
+.u-b0a3f8a.u-b0a3f8a{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: clamp(72px, 8vw, 120px) clamp(20px, 5vw, 64px) !important;display: flex !important;flex-direction: column !important;gap: 56px !important}
+.u-b492f66.u-b492f66{border-top: 2px solid #0A0F2C !important;border-bottom: 2px solid #0A0F2C !important}
+.u-b61106d.u-b61106d{min-height: 48px !important;padding: 0 20px !important;border-radius: 10px !important;border: 2px solid #0A0F2C !important;background: #FFFFFF !important;color: #0A0F2C !important;font: 700 15px 'DM Sans', system-ui, sans-serif !important;cursor: pointer !important}
+.u-b68a2c2.u-b68a2c2{padding: 10px 18px !important;border-radius: 999px !important;border: 2px solid #0A0F2C !important;font-weight: 700 !important;font-size: 15px !important}
+.u-b6e5098.u-b6e5098{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: clamp(72px, 8vw, 120px) clamp(20px, 5vw, 64px) !important;display: flex !important;flex-direction: column !important;gap: 32px !important}
+.u-background-0A0F2C--color-FFFFFF.u-background-0A0F2C--color-FFFFFF{background: #0A0F2C !important;color: #FFFFFF !important}
+.u-background-1D35E0--color-FFFFFF.u-background-1D35E0--color-FFFFFF{background: #1D35E0 !important;color: #FFFFFF !important}
+.u-background-E6FF4D--color-0A0F2C.u-background-E6FF4D--color-0A0F2C{background: #E6FF4D !important;color: #0A0F2C !important}
+.u-border-top-2px-solid-0A0F2C.u-border-top-2px-solid-0A0F2C{border-top: 2px solid #0A0F2C !important}
+.u-c16a6ad.u-c16a6ad{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: clamp(72px, 8vw, 120px) clamp(20px, 5vw, 64px) !important;display: flex !important;flex-direction: column !important;gap: 40px !important}
+.u-c3266f3.u-c3266f3{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: 40px clamp(20px, 5vw, 64px) !important;display: flex !important;flex-direction: column !important;gap: 18px !important}
+.u-c63167f.u-c63167f{margin: 0 !important;max-width: 1100px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 600 !important;font-size: clamp(34px, 4.6vw, 68px) !important;line-height: 1.02 !important;letter-spacing: -0.035em !important}
+.u-cc7de93.u-cc7de93{flex: 1 1 420px !important;display: flex !important;flex-direction: column !important;gap: 24px !important}
+.u-color-C9CFEA.u-color-C9CFEA{color: #C9CFEA !important}
+.u-color-E6FF4D.u-color-E6FF4D{color: #E6FF4D !important}
+.u-d63d111.u-d63d111{margin: 0 !important;max-width: 900px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(32px, 4vw, 56px) !important;line-height: 1 !important;letter-spacing: -0.035em !important}
+.u-d7c597b.u-d7c597b{display: flex !important;flex-wrap: wrap !important;align-items: flex-end !important;justify-content: space-between !important;gap: 24px 64px !important}
+.u-da67948.u-da67948{margin: 0 !important;max-width: 1040px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(36px, 5vw, 72px) !important;line-height: 0.98 !important;letter-spacing: -0.035em !important}
+.u-df7ac79.u-df7ac79{margin: 0 !important;flex: 2 1 420px !important;font-size: 20px !important;color: #2B3252 !important}
+.u-display-flex--flex-direction-column.u-display-flex--flex-direction-column{display: flex !important;flex-direction: column !important}
+.u-display-flex--flex-direction-column--gap-14px.u-display-flex--flex-direction-column--gap-14px{display: flex !important;flex-direction: column !important;gap: 14px !important}
+.u-display-flex--flex-direction-column--gap-28px.u-display-flex--flex-direction-column--gap-28px{display: flex !important;flex-direction: column !important;gap: 28px !important}
+.u-display-flex--flex-wrap-wrap--gap-10px.u-display-flex--flex-wrap-wrap--gap-10px{display: flex !important;flex-wrap: wrap !important;gap: 10px !important}
+.u-display-flex--flex-wrap-wrap--gap-12px.u-display-flex--flex-wrap-wrap--gap-12px{display: flex !important;flex-wrap: wrap !important;gap: 12px !important}
+.u-display-flex--flex-wrap-wrap--gap-16px.u-display-flex--flex-wrap-wrap--gap-16px{display: flex !important;flex-wrap: wrap !important;gap: 16px !important}
+.u-display-flex--flex-wrap-wrap--gap-20px.u-display-flex--flex-wrap-wrap--gap-20px{display: flex !important;flex-wrap: wrap !important;gap: 20px !important}
+.u-display-flex--flex-wrap-wrap--gap-32px-56px.u-display-flex--flex-wrap-wrap--gap-32px-56px{display: flex !important;flex-wrap: wrap !important;gap: 32px 56px !important}
+.u-display-flex--flex-wrap-wrap--gap-36px-48px.u-display-flex--flex-wrap-wrap--gap-36px-48px{display: flex !important;flex-wrap: wrap !important;gap: 36px 48px !important}
+.u-e79dcf3.u-e79dcf3{flex: 1 1 300px !important;box-sizing: border-box !important;padding: 32px !important;border-radius: 20px !important;background: #F0F2FB !important;display: flex !important;flex-direction: column !important;gap: 14px !important}
+.u-e85b364.u-e85b364{margin: 0 !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-weight: 800 !important;font-size: clamp(50px, 9vw, 136px) !important;line-height: 0.92 !important;letter-spacing: -0.04em !important}
+.u-eb85469.u-eb85469{display: inline-flex !important;align-items: center !important;gap: 10px !important;font-family: 'Bricolage Grotesque', system-ui, sans-serif !important;font-size: 26px !important;font-weight: 800 !important;letter-spacing: -0.03em !important;color: #FFFFFF !important}
+.u-ebbc3be.u-ebbc3be{margin: 0 !important;font-size: 14px !important;font-weight: 700 !important;color: #1D35E0 !important}
+.u-ec491b6.u-ec491b6{max-width: 1280px !important;margin: 0 auto !important;box-sizing: border-box !important;padding: clamp(72px, 8vw, 120px) clamp(20px, 5vw, 64px) !important;display: flex !important;flex-direction: column !important;gap: 64px !important}
+.u-efcae4e.u-efcae4e{margin: 0 !important;padding: 12px 14px !important;border-radius: 10px !important;background: #0A0F2C !important;color: #FFFFFF !important;font-size: 14px !important}
+.u-f8b72b9.u-f8b72b9{flex: 1 1 150px !important;display: flex !important;flex-direction: column !important;gap: 4px !important}
+.u-fcc5a2a.u-fcc5a2a{display: inline-flex !important;align-items: center !important;min-height: 52px !important;padding: 0 30px !important;border-radius: 999px !important;border: 2px solid #FFFFFF !important;color: #FFFFFF !important;font-size: 17px !important;font-weight: 700 !important}
+.u-font-weight-700--color-E6FF4D.u-font-weight-700--color-E6FF4D{font-weight: 700 !important;color: #E6FF4D !important}
+.u-margin-0--color-2B3252.u-margin-0--color-2B3252{margin: 0 !important;color: #2B3252 !important}
+.u-margin-0--color-4A5170.u-margin-0--color-4A5170{margin: 0 !important;color: #4A5170 !important}
+.u-margin-0--font-size-14px--color-4A5170.u-margin-0--font-size-14px--color-4A5170{margin: 0 !important;font-size: 14px !important;color: #4A5170 !important}
+.u-margin-0--font-size-15px--color-4A5170.u-margin-0--font-size-15px--color-4A5170{margin: 0 !important;font-size: 15px !important;color: #4A5170 !important}
+.u-margin-0--font-weight-700.u-margin-0--font-weight-700{margin: 0 !important;font-weight: 700 !important}
+.u-margin-0--max-width-600px--font-size-20px.u-margin-0--max-width-600px--font-size-20px{margin: 0 !important;max-width: 600px !important;font-size: 20px !important}
+.u-margin-0--max-width-620px--font-size-20px.u-margin-0--max-width-620px--font-size-20px{margin: 0 !important;max-width: 620px !important;font-size: 20px !important}
+.u-margin-0-0-6px--font-weight-700.u-margin-0-0-6px--font-weight-700{margin: 0 0 6px !important;font-weight: 700 !important}
+.u-padding-12px-0--color-FFFFFF.u-padding-12px-0--color-FFFFFF{padding: 12px 0 !important;color: #FFFFFF !important}
+.u-padding-6px-0--color-C9CFEA.u-padding-6px-0--color-C9CFEA{padding: 6px 0 !important;color: #C9CFEA !important}

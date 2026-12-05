@@ -1,0 +1,3 @@
+<svg viewBox="0 0 100 92" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><style>.a1{animation:sdash 1.6s linear 0s infinite normal none}@keyframes sdash { 
+  100% { stroke-dashoffset: -18; }
+}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><path d="M50 46L22 14M50 46L78 12M50 46L84 45M50 46L76 80M50 46L24 81M50 46L18 47" fill="none" stroke="rgb(255, 155, 106)" stroke-width="1.5" stroke-dasharray="4, 6" vector-effect="non-scaling-stroke" class="a1" style="transform-origin:0px 0px;transform-box:view-box"></path></svg>

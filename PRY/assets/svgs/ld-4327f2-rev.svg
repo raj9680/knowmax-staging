@@ -1,0 +1,6 @@
+<svg width="24" height="23" viewBox="-14 -10 148 140" xmlns="http://www.w3.org/2000/svg"><style>.a1{animation:ldRot 3.6s cubic-bezier(0.65, 0, 0.35, 1) 0s infinite normal none}.a2{animation:ldBr 1.8s ease-in-out 0s infinite normal none}.a3{animation:ldBr 1.8s ease-in-out -0.18s infinite normal none}.a4{animation:ldBr 1.8s ease-in-out -0.36s infinite normal none}@keyframes ldRot { 
+  100% { transform: rotate(360deg); }
+}@keyframes ldBr { 
+  0%, 100% { transform: none; }
+  50% { transform: translate(calc(var(--rx)*.7),calc(var(--ry)*.7)); }
+}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><g class="a1" style="transform-origin:95px 95px;transform-box:fill-box"><circle cx="60" cy="54" r="95" fill="none"></circle><circle cx="39.2" cy="42" r="34" fill="rgb(43, 76, 240)" class="a2" style="transform-origin:34px 34px;transform-box:fill-box;mix-blend-mode:multiply"></circle><circle cx="80.8" cy="42" r="34" fill="rgb(255, 155, 106)" class="a3" style="transform-origin:34px 34px;transform-box:fill-box;mix-blend-mode:multiply"></circle><circle cx="60" cy="78" r="34" fill="rgb(53, 201, 160)" class="a4" style="transform-origin:34px 34px;transform-box:fill-box;mix-blend-mode:multiply"></circle></g></svg>

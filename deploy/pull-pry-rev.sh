@@ -18,7 +18,7 @@ WORK_DIR="/var/lib/km-pry"                          # outside the web root
 KEEP_BACKUPS=20                                     # backup sets to keep
 # ---------------------------------------------------------------------------
 
-ALLOW='^PRY/([a-z0-9._-]+/)*[a-z0-9._-]+-rev\.[a-z0-9]+$'
+ALLOW='^(PRY/([a-z0-9._-]+/)*[a-z0-9._-]+-rev\.[a-z0-9]+|PRY/index\.html)$'   # index.html: the one exception, so /km/ opens the homepage
 LOG="$WORK_DIR/deploy.log"
 mkdir -p "$WORK_DIR/backups"
 exec 9>"$WORK_DIR/.lock"; flock -n 9 || exit 0      # one run at a time

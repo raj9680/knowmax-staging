@@ -1,0 +1,13 @@
+<svg viewBox="0 0 400 360" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="200" cy="150" rx="150" ry="14" fill="rgb(218, 221, 230)"></ellipse>
+<rect x="70" y="52" width="260" height="96" rx="34" fill="rgb(255, 255, 255)" stroke="rgb(195, 203, 230)" stroke-width="2"></rect>
+<rect x="150" y="96" width="100" height="8" rx="4" fill="rgb(43, 76, 240)"></rect>
+<circle cx="296" cy="100" r="5" fill="rgb(195, 203, 230)"></circle>
+<rect x="50" y="212" width="300" height="96" rx="20" fill="rgb(11, 21, 51)"></rect>
+<circle cx="92" cy="260" r="13" fill="none" stroke="rgb(140, 151, 184)" stroke-width="3"></circle><circle cx="92" cy="260" r="4" fill="rgb(140, 151, 184)"></circle>
+<rect x="128" y="244" width="40" height="32" rx="5" fill="rgb(255, 155, 106)"></rect>
+<rect x="180" y="244" width="40" height="32" rx="5" fill="rgb(70, 80, 107)"></rect>
+<rect x="232" y="244" width="40" height="32" rx="5" fill="rgb(70, 80, 107)"></rect>
+<circle cx="310" cy="260" r="5" fill="rgb(255, 255, 255)"></circle>
+<text x="200" y="334" text-anchor="middle" font-family="Geist, system-ui, sans-serif" font-size="13" fill="rgb(70, 80, 107)">Back panel</text>
+</svg>
