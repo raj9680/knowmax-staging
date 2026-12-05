@@ -1,0 +1,3 @@
+<svg viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg"><style>.a1{animation:pfxr 36s linear 0s infinite normal none}@keyframes pfxr { 
+  100% { transform: rotate(360deg); }
+}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><circle cx="200" cy="186" r="176" fill="none" stroke="rgba(255, 255, 255, 0.2)" stroke-width="1.2" stroke-dasharray="3, 7"></circle><g class="a1" style="transform-origin:200px 186px;transform-box:view-box"><circle cx="24" cy="186" r="5" fill="rgb(174, 191, 255)"></circle><circle cx="288" cy="34" r="5" fill="rgb(255, 194, 161)"></circle><circle cx="288" cy="338" r="5" fill="rgb(123, 227, 191)"></circle></g></svg>
