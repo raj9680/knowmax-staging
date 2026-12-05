@@ -10,6 +10,7 @@ Every file ends in `-rev`. An update replaces the same file under the same name.
 header-rev.php                 shared header   (get_header( 'rev' ))
 footer-rev.php                 shared footer   (get_footer( 'rev' ))
 templates/<page>-rev.php       one per page    (Template Name: <Page> Rev)
+PRY/<name>-rev.<ext>           PRY folder beside templates/ (not synced by deploy/pull-rev.sh; set up separately)
 assets/css/common-rev.css      shared skeleton: tokens, type, buttons, header, footer
 assets/js/common-rev.js        only if ever needed (none today)
 assets/svgs/<name>-rev.svg     every SVG, referenced from HTML with <img>
