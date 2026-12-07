@@ -1826,3 +1826,18 @@ section[id]{scroll-margin-top:96px}
 .u-w-92p.u-w-92p{width: 92%}
 .u-w-96p.u-w-96p{width: 96%}
 .u-white-space-nowrap.u-white-space-nowrap{white-space: nowrap !important}
+/* iceberg section (dg2) on tablets and phones: one column, iceberg above the list, text wraps */
+@media (max-width:900px){
+.dg2{grid-template-columns:minmax(0,1fr)}
+.dg2-g{display:none}
+.dg2-v{display:block;min-height:0;height:clamp(240px,62vw,420px)}
+.dg2 .dg2-svg{inset:0;width:100%;height:100%;translate:none}
+.dg2-top{height:auto;padding-top:22px;padding-bottom:22px}
+.dg2-l li{flex:none;height:auto;min-height:64px}
+.dg2-l li span{white-space:normal;overflow:visible;text-overflow:clip}
+.dg2-l li i{display:none}
+}
+@media (min-width:901px) and (max-width:1200px){
+.dg2-l li{flex:none;height:auto;min-height:64px}
+.dg2-l li span{white-space:normal;overflow:visible;text-overflow:clip}
+}
