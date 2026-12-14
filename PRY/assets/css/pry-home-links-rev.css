@@ -1,0 +1,4 @@
+/* homepage footer: "more pages" links to every PRY page except the comparison pages */
+.fq-more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:48px;padding-top:40px;border-top:1px solid rgba(var(--ink-rgb),.1)}
+@media (max-width:900px){.fq-more{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fq-more{grid-template-columns:minmax(0,1fr);gap:24px}}
