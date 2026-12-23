@@ -56,7 +56,7 @@ get_header("second");
   .km-lockup .km-hs svg { width: 34px; height: 34px; }
   .km-intro .km-headline { margin: 0 0 14px; font-family: inherit; font-size: 40px; line-height: 1.15; font-weight: 700; color: #0C2F38; }
   .km-intro .km-lede { margin: 0; max-width: 470px; font-size: 18px; line-height: 1.55; }
-  .km-intro .km-lede strong { padding: 1px 8px 2px; border-radius: 6px; background: linear-gradient(85deg, #FFB163 0%, #F8D33F 100%); color: #0C2F38; font-weight: 700; white-space: nowrap; }
+  .km-intro .km-lede strong { color: inherit; font-weight: 700; font-style: italic; }
 
   /* ---------- Card ---------- */
   .km-signup { width: 100%; max-width: 500px; margin: 0; justify-self: end; }
