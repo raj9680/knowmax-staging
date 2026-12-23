@@ -199,7 +199,7 @@ get_header("second");
   <!-- Heading across both columns -->
   <div class="km-video-head">
     <p class="km-video-tag">Product demo</p>
-    <h2 id="km-video-title">See Knowmax at work inside Webex</h2>
+    <h2 id="km-video-title">Watch Knowmax work inside Webex CX</h2>
     <p class="km-video-text">Follow one delayed-flight request through a phone call, a chat and a live agent's desktop, all using the same approved knowledge.</p>
   </div>
   <div class="km-intro">
