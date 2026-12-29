@@ -1,0 +1,35 @@
+<div class="businessBlocks">
+
+					<?php $i == 0; ?>
+ 
+						<?php while( has_sub_field('businesses') ): ?>
+
+							<?php $i++; ?>
+					 
+							<div class="businessBlock<?php if($i % 2){ echo ' odd'; } else { echo ' even';} ?>">
+
+								<div class="container">
+
+									<div class="businessBlockImg notViewed<?php if($i % 2){ echo ' wow fadeInLeft'; } else { echo ' wow fadeInRight';} ?>">
+
+										<img src="<?php the_sub_field('business_image'); ?>" alt="<?php the_sub_field('business_title'); ?>" />
+
+									</div>
+									
+									<div class="businessBlockContent notViewed">
+
+										<span class="businessTitle"><?php the_sub_field('business_title'); ?></span>
+
+										<div class="businessDescription"><?php the_sub_field('business_description'); ?></div>
+
+									</div>
+
+									<div class="clearfix"></div>
+
+								</div>								
+
+							</div>
+					 
+						<?php endwhile; ?>
+
+				</div>
