@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 19.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="-71 336 218 132" style="enable-background:new -71 336 218 132;" xml:space="preserve">
+<style type="text/css">
+	.st0{opacity:0.9;}
+	.st1{fill:url(#SVGID_1_);}
+	.st2{opacity:0.1;enable-background:new    ;}
+	.st3{clip-path:url(#SVGID_3_);}
+	.st4{fill:none;stroke:#FFFFFF;stroke-width:2;stroke-miterlimit:10;}
+	.st5{fill:none;stroke:url(#SVGID_4_);stroke-width:3;stroke-linecap:round;stroke-miterlimit:10;}
+</style>
+<g>
+	<g class="st0">
+		
+			<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="-56.8401" y1="334.0334" x2="101.1599" y2="422.0334" gradientTransform="matrix(1 0 0 -1 0 796)">
+			<stop  offset="0" style="stop-color:#EE9E64"/>
+			<stop  offset="1" style="stop-color:#F2BB6C"/>
+		</linearGradient>
+		<path class="st1" d="M-45.8,338.8c-0.3,0.5-21.5,18.1-21.9,64c-0.3,41.2,21.5,63.6,21.8,64l191.2-0.4v-128
+			C145.3,338.5-36,338.8-45.8,338.8z"/>
+	</g>
+	<g class="st2">
+		<g>
+			<defs>
+				<path id="SVGID_2_" d="M-41.2,465.7h-5.1c-26.8-35.4-28.8-91.1,0-125.8h5.1V465.7z"/>
+			</defs>
+			<clipPath id="SVGID_3_">
+				<use xlink:href="#SVGID_2_"  style="overflow:visible;"/>
+			</clipPath>
+			<g class="st3">
+				<line class="st4" x1="-66.1" y1="285.9" x2="-2.5" y2="349.3"/>
+				<line class="st4" x1="-66.1" y1="292.7" x2="-2.5" y2="356"/>
+				<line class="st4" x1="-66.1" y1="299.4" x2="-2.5" y2="362.7"/>
+				<line class="st4" x1="-66.1" y1="306.1" x2="-2.5" y2="369.4"/>
+				<line class="st4" x1="-66.1" y1="312.8" x2="-2.5" y2="376.1"/>
+				<line class="st4" x1="-66.1" y1="319.5" x2="-2.5" y2="382.8"/>
+				<line class="st4" x1="-66.1" y1="326.2" x2="-2.5" y2="389.5"/>
+				<line class="st4" x1="-66.1" y1="332.9" x2="-2.5" y2="396.2"/>
+				<line class="st4" x1="-66.1" y1="339.6" x2="-2.5" y2="402.9"/>
+				<line class="st4" x1="-66.1" y1="346.3" x2="-2.5" y2="409.6"/>
+				<line class="st4" x1="-66.1" y1="353" x2="-2.5" y2="416.3"/>
+				<line class="st4" x1="-66.1" y1="359.7" x2="-2.5" y2="423"/>
+				<line class="st4" x1="-66.1" y1="366.4" x2="-2.5" y2="429.7"/>
+				<line class="st4" x1="-66.1" y1="373.1" x2="-2.5" y2="436.4"/>
+				<line class="st4" x1="-66.1" y1="379.8" x2="-2.5" y2="443.1"/>
+				<line class="st4" x1="-66.1" y1="386.5" x2="-2.5" y2="449.8"/>
+				<line class="st4" x1="-66.1" y1="393.2" x2="-2.5" y2="456.5"/>
+				<line class="st4" x1="-66.1" y1="399.9" x2="-2.5" y2="463.2"/>
+				<line class="st4" x1="-66.1" y1="406.6" x2="-2.5" y2="469.9"/>
+				<line class="st4" x1="-66.1" y1="413.3" x2="-2.5" y2="476.6"/>
+				<line class="st4" x1="-66.1" y1="420" x2="-2.5" y2="483.3"/>
+				<line class="st4" x1="-66.1" y1="426.7" x2="-2.5" y2="490"/>
+				<line class="st4" x1="-66.1" y1="432.5" x2="-2.5" y2="495.8"/>
+				<line class="st4" x1="-66.1" y1="438.3" x2="-2.5" y2="501.6"/>
+				<line class="st4" x1="-66.1" y1="444" x2="-2.5" y2="507.4"/>
+			</g>
+		</g>
+	</g>
+	<g>
+		
+			<linearGradient id="SVGID_4_" gradientUnits="userSpaceOnUse" x1="-31.1383" y1="312.1879" x2="131.287" y2="474.6132" gradientTransform="matrix(1 0 0 -1 0 796)">
+			<stop  offset="1.005025e-002" style="stop-color:#FF7600"/>
+			<stop  offset="0.8818" style="stop-color:#FCB200"/>
+			<stop  offset="1" style="stop-color:#FCBA00"/>
+		</linearGradient>
+		<path class="st5" d="M-45.8,338.8c-0.3,0.5-21.5,18.1-21.9,64c-0.3,41.2,21.5,63.6,21.8,64l191.2-0.4v-128
+			C145.3,338.5-36,338.8-45.8,338.8z"/>
+	</g>
+</g>
+</svg>

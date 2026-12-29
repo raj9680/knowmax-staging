@@ -1,0 +1,16 @@
+<svg 
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="1238px" height="714px">
+<defs>
+<radialGradient id="PSgrad_0">
+  <stop offset="0%" stop-color="rgb(253,255,255)" stop-opacity="1" />
+  <stop offset="100%" stop-color="rgb(202,230,237)" stop-opacity="1" />
+</radialGradient>
+
+</defs>
+<path fill-rule="evenodd"  fill="rgb(182, 255, 251)"
+ d="M92.657,713.998 L-0.001,661.497 L1146.294,-0.015 L1237.998,50.576 L92.657,713.998 Z"/>
+<path fill="url(#PSgrad_0)"
+ d="M92.657,713.998 L-0.001,661.497 L1146.294,-0.015 L1237.998,50.576 L92.657,713.998 Z"/>
+</svg>

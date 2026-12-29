@@ -1,0 +1,6143 @@
+    body {
+
+    font-family: 'Titillium Web', sans-serif;
+    color: #000;
+    margin: 0px auto;
+    padding-top: 50px;
+}
+
+h1,h2{
+	text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+}
+h2
+{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+h3
+{
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+p
+{
+    font-size: 16px;
+}
+    #how_we_do_img_mob
+{
+    display: none;
+}
+header {
+    height: auto;
+    padding: 5px 0 5px !important;
+    background: #fff;
+    width: 100%;
+    z-index: 999;
+    box-shadow: 0 4px 17px rgba(0, 0, 0, 0.1);
+    top: 0;
+}
+
+header .fa-bars {
+    color: rgb(26, 180, 216);
+    float: right;
+    font-size: 30px;
+    margin-top: 10px;
+    display: none;
+}
+header a
+{
+    display: inline-block;
+}
+header img {
+    margin-left: 120px;
+}
+
+header ul#nav {
+    padding: 0;
+    margin: 0;
+    float: right;
+    margin-right: 140px;
+    transform: translateY(15px);
+	margin-top: -10px;
+}
+
+header ul#nav > li {
+    list-style-type: none;
+    display: inline-block;
+/*     text-transform: uppercase; */
+    font-size: 16px;
+    margin-left: 35px;
+    font-weight: 600;
+}
+
+header ul#nav > li a {
+    color: #000000a6;
+    text-decoration: none;
+    display: block;
+    transition: color 0.4s;
+}
+
+header ul#nav > li a:hover {
+    color: #000;
+    cursor: pointer;
+}
+
+header ul#nav > li#industries ul.sub-nav,
+header ul#nav > li#contact ul.sub-nav {
+    width: 195px;
+    position: absolute;
+    background: #fff;
+    box-shadow: 1px 3px 10px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 0;
+    display: none;
+    transition: all 0.5s;
+}
+
+header ul#nav > li#industries:hover ul.sub-nav,
+header ul#nav > li#contact:hover ul.sub-nav {
+    display: block;
+}
+
+header ul#nav > li#industries ul.sub-nav li a,
+header ul#nav > li#contact ul.sub-nav li a {
+    padding: 10px;
+    display: block;
+    transition: all 0.4s;
+    border-bottom: solid 1px #eee;
+}
+
+header ul#nav > li#industries ul.sub-nav li a:hover,
+header ul#nav > li#contact ul.sub-nav li a:hover {
+    background: rgb(26, 180, 216);
+    color: #fff !important;
+}
+
+main {
+/*    clear: both;
+    margin: 0 auto;
+    width: 100%;*/
+}
+
+main.home .banner {
+    margin: 0 auto;
+    overflow: hidden;
+    width: 100%;
+    z-index: -1;
+}
+
+main.home .banner .salute {
+    position: absolute;
+    left: 0;
+    z-index: 1;
+    margin-top: 65px;
+    height: 368px;
+    width: 556px;
+}
+
+main.home .banner .salute .acc-value {
+    transform: translateY(79px);
+    width: 500px;
+    color: #fff;
+}
+
+main.home .banner .salute .acc-value h2 {
+    font-size: 36px;
+}
+
+main.home .banner .salute .acc-value p {
+    font-size: 18px;
+    width: 460px;
+    margin-left: 108px;
+}
+
+main.home .banner .blue-bg {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.home .banner .slider > div {
+    color: #fff;
+}
+
+main.home .banner .slider > div h2 {
+    font-size: 36px;
+    font-weight: 400;
+    margin: 0;
+    margin-left: 50%;
+    padding-top: 130px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    text-transform: none;
+    line-height: 46px;
+}
+
+main.home .banner .slider > div p {
+    margin-left: 50%;
+    font-size: 17px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+main.home .banner .slider > div .buttons {
+    width: 100%;
+    max-width: 600px;
+    margin-left: 50%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+main.home .banner .slider > div .buttons a {
+    display: block;
+    margin: 10px;
+    width: 100%;
+    max-width: 180px;
+    padding: 13px 0;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bolder;
+    color: #000;
+/*    background: rgb(46, 180, 213);
+    box-shadow: 5px 5px 0 rgba(46, 180, 213, 0.4);*/
+    background: #fff;
+    /* box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.2); */
+}
+
+main.home .banner .slider > div .buttons a:last-child {
+    /* text-transform: uppercase; */
+    border: 1px solid #fff;
+    color: rgb(255, 255, 255);
+    background: #ffffff14;
+    /* box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.2); */
+}
+
+main.home .slider .iot-solutions {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+}
+
+main.home .slider .bpm-solutions {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+}
+
+main.home .slider .digital-solutions {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+}
+
+main.home .slider .warehouse-solutions {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+}
+
+
+
+main .clients div {
+    text-align: center;
+}
+.clients .owl-stage
+{
+	margin:auto;
+}
+
+main .owl-carousel .owl-item img {
+    width: 120px;
+    margin: 0 auto;
+}
+
+main .owl-dots {
+    display: none;
+}
+
+main.home .what-we-offer,
+main.home .blog, main .clients, main.home .expertise .contents, .leverage,main.digital-main .digital-engagement ,main.contact-main .email-find, main.about-main .page-desc {
+    margin: 0 auto;
+    padding: 40px 87px;
+    height: auto;
+    max-width: 1600px;
+}
+
+main.home .what-we-offer h2,
+main.home .blog h2 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+main.home .what-we-offer .values,
+main.home .blog .values {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+main.home .what-we-offer .values div,
+main.home .blog .values div {
+    width: 30%;
+    height: auto;
+    border-radius: 7px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 5px 6px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    padding-bottom: 28px;
+    margin-right: 4%;
+}
+main.home .what-we-offer .values div:last-child,
+main.home .blog .values div:last-child
+{
+ margin-right: 0%;
+}
+
+main.home .what-we-offer .values div {
+    box-shadow: none;
+        width: 22.7%;
+        margin-right: 3%;
+}
+
+main.home .expertise {
+    background-color: rgb(247, 247, 247);
+    width: 100%;
+    max-width: 100%;
+}
+
+
+
+main.home .expertise .contents h2 {
+    font-size: 40px;
+        margin-bottom: 5px;
+}
+
+main.home .expertise .contents p {
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+main.home .expertise .values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 30px;
+}
+
+main.home .expertise .values div.boost {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 4;
+}
+
+main.home .expertise .values div.player {
+    grid-column-start: 3;
+}
+
+main.home .expertise .values div.warehouse {
+    grid-column-start: 3;
+}
+
+main.home .expertise .values div.boost h4 {
+    font-size: 28px;
+    margin: 0;
+    margin-top: 20px;
+}
+
+main.home .expertise .values div.boost a {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+main.home .expertise .values div.player h4,
+main.home .expertise .values div.warehouse h4 {
+    font-size: 20px;
+    margin: 0;
+    margin-top: 10px;
+}
+
+main.home .expertise .values div.player a,
+main.home .expertise .values div.warehouse a {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+main.home .what-we-offer .values div h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+main.home .expertise .values div h4,
+main.home .blog .values div h4 {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 26px;
+    font-weight: 600;
+    margin-bottom: 0px;
+
+}
+main.home .blog .values div
+{
+padding-bottom: 20px;
+}
+
+main.home .blog .values div h4 {
+    padding: 0 20px;
+        line-height: 25px;
+    height: 87px;
+}
+
+main.home .blog .values div p {
+    padding: 0 20px;
+}
+
+main.home .expertise .values div > img,
+main.home .blog .values div > img {
+    width: 100%;
+}
+
+main.home .what-we-offer .values div a,
+main.home .expertise .values div a,
+main.home .blog .values div a {
+    text-transform: uppercase;
+    color: rgb(26, 180, 216);
+    font-weight: 600;
+    display: block;
+    padding: 0 18px 0 0;
+    text-decoration: none;
+    font-size: 16px;
+}
+main.home .what-we-offer .values div p
+{
+margin-bottom: 20px;
+height:  112px;
+}
+
+main.home .what-we-offer .values div a:hover,
+main.home .blog .values div a:hover {
+    text-decoration: none;
+}
+
+main.home > .view-all {
+    color: rgb(26, 180, 216);
+    font-weight: 700;
+    display: block;
+    text-align: center;
+    width: 200px;
+    margin: 0 auto;
+    margin-top: 40px;
+    text-decoration: none;
+    font-size: 20px;
+    margin-bottom: 50px;
+}
+
+main.home > .view-all:hover {
+    text-decoration: none;
+}
+
+.opportunities {
+    background: url('images/Bring your personality to work_homepage.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 410px;
+    position: relative;
+    width: 100%;
+        border-top: 1px solid #bfbfbf;
+}
+
+.opportunities img {
+    margin-top: 20px;
+}
+
+.opportunities .careers {
+    position: absolute;
+    width: 540px;
+    top: 40px;
+    left: 90px;
+}
+
+.opportunities .careers h2 {
+    color: rgb(26, 180, 216);
+    font-size: 40px;
+    margin-bottom: 0;
+    letter-spacing: -0.3px;
+}
+
+.opportunities .careers p {
+    font-size: 17px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.opportunities .careers a {
+    background: rgb(26, 180, 216);
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 0 rgba(26, 180, 216, 0.3);
+    font-weight: 600;
+}
+
+.transform {
+    background: url('images/are-u-ready-bg.png');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 40px;
+    height: 400px;
+    transform: translateY(24px);
+}
+
+
+.transform .transform-values h2 {
+    float: left;
+    font-size: 40px;
+    color: #fff;
+    width: 50%;
+    margin: 0;
+    margin-top: 150px;
+}
+
+.transform .transform-values a {
+    float: left;
+    color: #000;
+    background: #fff;
+    display: block;
+    width: 220px;
+    text-align: center;
+    padding: 18px;
+    box-shadow: 4px 4px 0 rgba(255, 255, 255, 0.5);
+    font-weight: bolder;
+    text-decoration: none;
+    margin-top: 150px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.transform .transform-values img {
+    float: right;
+    margin-top: 150px;
+}
+
+footer {
+    padding-top: 30px;
+    padding-bottom: 0px;
+    background: #000;
+    color: #fff;
+
+}
+.footer-inner
+{
+        display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+footer > div >div {
+        width: 24.3%;
+    margin-right: 3%;
+}
+footer .resources
+{
+    width: 18%;
+    margin-right: 7%;
+}
+.resources hr
+{
+border-top: 1px solid #757575;
+}
+
+footer .resources {
+    width: 18%;
+    margin-right: 7%;
+}
+footer > div >div:last-child {
+
+    margin-right: 0%;
+
+}
+.p-left
+{
+    padding-left: 27px;
+    margin-bottom: 25px;
+}
+
+.company_detail
+{
+    width: 24.7%;
+}
+.company
+{
+    width: 20%;
+}
+
+
+footer > div div.subscribe input,
+footer > div div.subscribe button {
+    border: none;
+    outline: none;
+    padding: 15px;
+}
+
+footer > div div.subscribe button {
+    text-align: center;
+    padding: 12px 0;
+    background: rgb(26, 180, 216);
+    width: auto;
+    font-weight: bolder;
+    color: #fff;
+    margin: 0 auto;
+    box-shadow: 5px 5px 0 rgba(26, 180, 216, 0.3);
+}
+
+footer > div ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+footer > div ul li {
+    margin: 8px 0;
+}
+
+footer > div ul a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+    display: block;
+    font-size: 15px;
+}
+
+footer > div ul a:hover {
+    color: rgb(46, 180, 213);
+    cursor: pointer;
+}
+footer h4
+{
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.company_detail p
+{
+font-size: 13px;
+}
+.company_detail h5
+{
+font-size: 14px;
+font-weight: 600;
+margin-top: 20px;
+margin-bottom: 5px;
+}
+
+
+/********************
+    BFSI page CSS
+******************/
+
+.bfsi-main .bfsi-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 150px 0;
+    position: relative;
+    z-index: -1;
+}
+
+.bfsi-main .bfsi-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+main.bfsi-main .bfsi-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.bfsi-main .bfsi-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5.56%;
+}
+
+.bfsi-main .about-bfsi-solutions {
+    padding: 40px 0;
+    padding-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.bfsi-main .about-bfsi-solutions p {
+    line-height: 27px;
+    font-size: 17px;
+}
+
+main .achievements {
+    background: #D5E9F2;
+    padding: 0px 0
+}
+
+main .achievements h4 {
+        font-size: 30px;
+    margin: 5px 0px;
+    font-weight:  600;
+    }
+    main .achievements img
+    {
+        display: none;
+    }
+    .achievements figcaption
+    {
+    width: 100%;
+    align-self: center;
+    padding: 5px;
+    }
+main .achievements p {
+        font-size: 15px;
+        font-weight: 600;
+            padding-top: 6px;
+    }
+
+
+main .achievements .achieved {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+main .achievements .achieved > figure {
+
+    display: flex;
+    justify-content: space-between;
+    width: 22.7%;
+    text-align: center;
+    height: 180px;
+    border-radius: 50%;
+    margin-right: 3%;
+}
+main .achievements .achieved > figure:last-child {
+     margin-right: 0%;
+}
+main .achievements .achieved > figure h3 {
+    margin: 0;
+}
+
+main .achievements .achieved > figure p {
+    margin: 0;
+}
+
+
+main.bfsi-main .service-offering h2,
+main.bfsi-main .case-studies h2 {
+
+    margin-bottom: 20px;
+}
+
+main.bfsi-main .service-offering .path,
+main.bfsi-main .case-studies .path {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.cs_link
+{
+	cursor: pointer;
+}
+main.bfsi-main .service-offering .path > div,
+main.bfsi-main .case-studies .path > div.cs_link {
+    width: 23.8%;
+    height: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    margin-right:1.5%;
+}
+.service-offering
+{
+margin-bottom:60px!Important;
+}
+main.bfsi-main .service-offering .path > div:last-child, main.bfsi-main .case-studies .path div.cs_link:nth-child(3)
+{
+margin-right:0px!important;
+}
+main.bfsi-main .case-studies .path
+{
+justify-content: left;
+}
+main.bfsi-main .case-studies .path > div.cs_link {
+    width: 29.4%;
+    margin-right:5.9%!important;
+}
+main.bfsi-main .case-studies .path > div.cs_link:last-child
+{
+margin-right:0%!important;
+}
+main.bfsi-main .service-offering .path > div > img,
+main.bfsi-main .case-studies .path > div.cs_link > img {
+    width: 100%;
+}
+
+main.bfsi-main .service-offering .path > div h4,
+main.bfsi-main .case-studies .path > div.cs_link h4 {
+    font-size: 18px;
+    padding: 0 20px;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    line-height: 28px;
+
+}
+main.bfsi-main .case-studies .path > div.cs_link h4
+{
+	    height: 90px;
+}
+main.bfsi-main .service-offering .path > div p,
+main.bfsi-main .case-studies .path > div.cs_link p {
+    padding: 0 20px;
+    margin-bottom: 26px;
+    line-height: 25px;
+    height: 130px;
+}
+
+main.bfsi-main .service-offering .path > div a,
+main.bfsi-main .case-studies .path > div.cs_link a {
+    color: rgb(46, 180, 213);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+main.bfsi-main .service-offering .path > div a > img ,
+main.bfsi-main .case-studies .path > div.cs_link a > img {
+    padding-right: 10px;
+}
+
+/********************
+    Blog page CSS
+******************/
+
+.blog-main .blog-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 200px 0;
+    position: relative;
+    z-index: -1;
+}
+
+.blog-main .blog-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+.blog-main .blog-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+.blog-main .blog-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5.56%;
+}
+
+main.blog-main .blogs {
+    padding-top: 50px!important;
+    padding-bottom: 0px!important;
+}
+
+main.blog-main .blogs .path {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+main.blog-main .blogs .path > div {
+    width: 30%;
+    height: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    margin-right: 4%;
+    margin-bottom: 6%;
+}
+.path .full-blog-block:nth-child(3n+2) {
+    margin-right: 0px!important;
+}
+main.blog-main .blogs .path > div.col-md-8
+{
+	width: 60%;
+	margin: 0px;
+	box-shadow: none;
+    padding: 0px;
+}
+
+main.blog-main .blogs .path .post-img
+{
+	height: auto;
+
+}
+main.blog-main .blogs .path > div.col-md-4
+{
+	width: 34%;
+	margin: 0px;
+	box-shadow: none;
+	margin-left: 6%;
+}
+main.blog-main .blogs .path > div.col-md-4 label
+{
+    font-size: 18px;
+    padding: 0px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+main.blog-main .blogs .path > div.col-md-4 #searchform
+{
+	    margin-bottom: 40px;
+}
+main.blog-main .blogs .path > div.col-md-4 #searchform #s {
+    border: 1px solid #d2d2d2;
+    padding: 7px;
+    border-radius: 3px;
+    width: 60%;
+}
+main.blog-main .blogs .path > div.col-md-4 #searchform #searchsubmit {
+    background: #1ab4d8;
+    border: 0px;
+    color: #fff;
+    padding: 8px 30px;
+    margin-top: 10px;
+    box-shadow: 5px 5px 0 rgba(26, 180, 216, 0.3);
+    border-radius: 0px;
+        text-transform: uppercase;
+    font-weight: 600;
+    font-size: 16px;
+        width: 36%;
+        margin-left: 10px;
+}
+main.blog-main .blogs .path > div.col-md-4 #CONTACT_EMAIL,main.blog-main .blogs .path > div.col-md-4 #FIRSTNAME
+{
+background: none!important;
+
+}
+main.blog-main .blogs .path > div.col-md-4 button {
+    text-align: center;
+    padding: 12px 0;
+    background: rgb(26, 180, 216);
+    width: 200px;
+    font-weight: bolder;
+    color: #fff;
+    margin: 0 auto;
+    box-shadow: 5px 5px 0 rgba(26, 180, 216, 0.3);
+}
+main.blog-main .blogs .path > div  img {
+    width: 100%;
+    height: auto;
+}
+#wp_page_numbers
+{
+    margin-bottom: 40px;
+    width: auto!important;
+}
+#wp_page_numbers ul {
+    border: 0px!important;
+}
+#wp_page_numbers a {
+    padding: 12px 16px!important;
+    font-size: 16px!important;
+    font-family: monospace!important;
+    font-weight: bold!important;
+    color: #3a3a3a!important;
+}
+#wp_page_numbers li.active_page a
+{
+background: #18b5d8!important;
+color: #fff!important;
+}
+#wp_page_numbers a:hover {
+    color: #007cc3!important;
+    border-top: 2px solid #007cc3!important;
+}
+.custom-blog .col-md-12
+{
+    padding: 0px;
+}
+main.blog-main .blogs .path > div a
+{
+    text-decoration:none;
+}
+main.blog-main .blogs .path > div a h3 {
+    font-size: 23.5px;
+    margin: 10px 0;
+    margin-top: 15px;
+    padding: 0 20px;
+    font-weight: 600;
+    line-height: 30px;
+    color: #000;
+    text-decoration: none;
+}
+
+main.blog-main .blogs .path > div p {
+    padding: 0 20px;
+    font-size: 15px;
+    color: #000;
+}
+.slick-dots li
+{
+       margin: 0 2px!important;
+       top: 4px;
+}
+main.blog-main .blogs .path > div p a {
+    color: rgb(46, 180, 213);
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+main.blog-main .blogs .path > div label {
+    font-weight: bolder;
+    display: block;
+    margin-bottom: 30px;
+    padding: 0 20px;
+}
+
+main.blog-main .ai {
+    background: url('images/blog/img-ai.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 130px 0;
+    color: #fff;
+}
+
+main.blog-main .ai h2 {
+    text-align: center;
+    font-weight: 600;
+    font-size: 30px;
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+main.blog-main .ai label {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+
+/*************************
+    E-com page
+************************/
+main.ecom-main .ecom-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 150px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.ecom-main .ecom-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+.ecom-main .ecom-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.ecom-main .ecom-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5.56%;
+}
+
+main.ecom-main .about-ecom-solutions {
+    padding: 40px 0;
+    padding-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main.ecom-main .about-ecom-solutions p {
+    line-height: 27px;
+    font-size: 17px;
+}
+
+main.ecom-main .service-offering,
+main.ecom-main .case-studies {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+main.ecom-main .service-offering h2,
+main.ecom-main .case-studies h2 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+main.ecom-main .service-offering .path,
+main.ecom-main .case-studies .path {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+main.ecom-main .service-offering .path > div,
+main.ecom-main .case-studies .path > div {
+    width: 345px;
+    height: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+main.ecom-main .service-offering .path > div > img,
+main.ecom-main .case-studies .path > div > img {
+    width: 100%;
+}
+
+main.ecom-main .service-offering .path > div h4,
+main.ecom-main .case-studies .path > div h4 {
+    font-size: 18px;
+    padding: 0 20px;
+}
+
+main.ecom-main .service-offering .path > div p,
+main.ecom-main .case-studies .path > div p {
+    padding: 0 20px;
+    margin-bottom: 26px;
+}
+
+main.ecom-main .service-offering .path > div a,
+main.ecom-main .case-studies .path > div a {
+    color: rgb(46, 180, 213);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+main.ecom-main .service-offering .path > div a > img ,
+main.ecom-main .case-studies .path > div a > img {
+    padding-right: 10px;
+}
+
+
+/***********************
+    BPM page
+************************/
+main.bpm-main .bpm-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 150px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.bpm-main .bpm-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+main.bpm-main .bpm-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.bpm-main .bpm-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5.56%;
+}
+
+main.bpm-main .about-bpm-solutions {
+    padding: 40px 0;
+    padding-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main.ecom-main .about-ecom-solutions p {
+    line-height: 27px;
+    font-size: 17px;
+}
+
+main.bpm-main .expertise {
+    background: url('images/bpm/our-expertise-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 0;
+
+}
+
+main.bpm-main .expertise h2 {
+    color: #fff;
+     margin-bottom: 20px;
+    font-size: 30px;
+    width: 100%;
+}
+
+main.bpm-main .expertise .expertises {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+main.bpm-main .expertise .expertises > div, main.iot-main .expertise .expertises > div {
+    background: #fff;
+    width: 20.1%;
+    height: 270px;
+    padding: 15px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-right: 6.5%;
+}
+main.bpm-main .expertise .expertises > div:last-child, main.iot-main .expertise .expertises > div:last-child
+{
+    margin-right: 0%;
+}
+main.bpm-main .expertise .expertises > div:hover .contents {
+    transform: translateY(-250px);
+}
+
+main.bpm-main .expertise .expertises > div .contents {
+    transition: all 0.9s;
+    text-align: center;
+    margin-top: 65px;
+}
+main.bpm-main .expertise .expertises > div .contents img
+{
+    width:65px;
+}
+main.bpm-main .expertise .expertises > div h4 {
+    text-align: center;
+    font-size: 17.5px;
+    line-height: 26px;
+}
+
+main.bpm-main .expertise .expertises > div p {
+    margin-top: 90px;
+    transition: all 1s;
+    padding: 0 20px;
+}
+
+main.bpm-main .prediction {
+    /* padding: 80px 0 20px 0; */
+    /* position: relative; */
+    width: 70%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+main.bpm-main .prediction .bpm-mobile-process {
+    display: none;
+}
+
+main.bpm-main .prediction h2 {
+    text-align: center;
+    font-size: 34px;
+}
+
+main.bpm-main .prediction > h3 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+main.bpm-main .prediction > p {
+    text-align: center;
+}
+
+main.bpm-main .prediction .optimization {
+    position: absolute;
+    left: 0;
+}
+
+main.bpm-main .prediction .optimization a {
+    font-weight: bolder;
+    display: block;
+    width: 200px;
+    color: #fff;
+    transform: rotate(-90deg) translate(-90%, -120%);
+    background: rgb(46, 180, 213);
+    text-decoration: none;
+    padding: 20px 0;
+    text-align: center;
+}
+
+main.bpm-main .prediction .technology-bar {
+    background: rgb(96, 96, 98);
+    color: #fff;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 20px 0;
+    position: absolute;
+    top: 720px;
+    width: 100%;
+}
+
+main.bpm-main .prediction .contents {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+main.bpm-main .prediction .contents > div {
+    width: 300px;
+    margin: 20px;
+    margin-bottom: 30px;
+}
+
+main.bpm-main .prediction .contents > div > img {
+    display: block;
+    margin: 0 auto;
+    width: 70px;
+    transform: translateY(24px);
+}
+
+main.bpm-main .prediction .contents > div .title {
+    width: 200px;
+    height: 200px;
+    background: rgb(46, 181, 213);
+    border-radius: 30px;
+    position: relative;
+    transform: rotate(45deg);
+    margin: 0 auto;
+    z-index: -1;
+}
+
+main.bpm-main .prediction .contents > div:nth-child(even) .title {
+    background: rgb(48, 77, 121);
+}
+
+main.bpm-main .prediction .contents > div .title h3 {
+    position: absolute;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 25px;
+    margin: 0;
+    font-weight: 600;
+    text-align: center;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-50%) rotate(-45deg);
+}
+
+main.bpm-main .prediction .contents > div ul.top {
+    padding: 0;
+    list-style: square;
+    padding-left: 20px;
+    margin-top: 40px;
+}
+
+main.bpm-main .prediction .contents > div ul.top li {
+    text-align: left;
+    font-weight: bolder;
+    color: rgba(74, 74, 74);
+    font-size: 18px;
+}
+
+main.bpm-main .prediction .contents > div div.about {
+    color: rgba(74, 74, 74);
+    padding: 0 15px;
+    border-top: solid 2px #fff;
+    border-left: solid 2px rgb(46, 181, 213);
+    border-right: solid 2px rgb(46, 181, 213);
+    border-bottom: solid 10px rgb(46, 181, 213);
+    overflow: hidden;
+    margin-top: 100px;
+}
+
+main.bpm-main .prediction .contents > div:nth-child(even) div.about {
+    border-left: solid 2px rgb(48, 77, 121);
+    border-right: solid 2px rgb(48, 77, 121);
+    border-bottom: solid 10px rgb(48, 77, 121);
+}
+
+main.bpm-main .prediction .contents > div div.about .triangle {
+    width: 50px;
+    height: 50px;
+    background: rgb(46, 181, 213);
+    border-radius: 7px;
+    margin: 0 auto;
+    transform: rotate(-45deg) translate(18px, -27px);
+}
+
+main.bpm-main .prediction .contents > div:nth-child(even) div.about .triangle {
+    background: rgb(48, 77, 121);
+}
+
+main.bpm-main .prediction .contents > div div.about h4,
+main.bpm-main .prediction .contents > div div.about p {
+    text-align: left;
+    margin: 0;
+}
+
+main.bpm-main .prediction .contents > div div.about ul.bottom {
+    list-style: square;
+    padding: 0;
+    text-align: left;
+    padding-left: 20px;
+}
+
+
+/****************************
+        IOT page
+*****************************/
+main.iot-main .iot-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 150px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.iot-main .iot-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+main.iot-main .iot-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.iot-main .iot-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5.56%;
+}
+
+main.iot-main  .about-iot-solutions {
+    padding: 40px 0;
+    padding-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main.iot-main .about-iot-solutions p {
+    line-height: 27px;
+    font-size: 17px;
+}
+
+main.iot-main .expertise {
+    background: url('images/img-our-expertise-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 0;
+}
+
+main.iot-main .expertise h2 {
+    color: #fff;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+main.iot-main .expertise .expertises {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+/*
+main.iot-main .expertise .expertises > div {
+    background: #fff;
+    width: 250px;
+    height: 270px;
+    padding: 20px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+*/
+main.iot-main .expertise .expertises > div .contents {
+    transition: all 0.9s;
+    text-align: center;
+    margin-top: 45px;
+}
+
+main.iot-main .expertise .expertises > div h4 {
+    text-align: center;
+    font-size: 18.5px;
+    line-height: 26px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+main.iot-main .expertise .expertises > div p {
+    margin-top: 110px;
+    transition: all 1s;
+}
+
+main.iot-main .expertise .expertises > div:hover .contents {
+    transform: translateY(-250px);
+}
+
+main.iot-main .how-we-do-it,main.iot-main .action-analytics {
+    padding-top: 50px!important;
+    padding-bottom:50px!important
+}
+
+main.iot-main .how-we-do-it h2,
+main.iot-main .action-analytics h2 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+main.iot-main .how-we-do-it .path,
+main.iot-main .action-analytics .path {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+main.iot-main .how-we-do-it .path > div,main.iot-main .action-analytics .path > div {
+    width: 31%;
+    height: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    margin-right: 3%
+}
+main.iot-main .how-we-do-it .path > div:last-child, main.iot-main .action-analytics .path > div:last-child
+{
+    margin-right: 0px;
+}
+
+main.iot-main .how-we-do-it .path > div > img,
+main.iot-main .action-analytics .path > div > img {
+    width: 100%;
+}
+
+main.iot-main .how-we-do-it .path > div h4,
+main.iot-main .action-analytics .path > div h4 {
+    font-size: 20px;
+    padding: 0 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+main.iot-main .how-we-do-it .path > div p,
+main.iot-main .action-analytics .path > div p {
+    padding: 0 20px;
+    margin-bottom: 26px;
+    line-height: 25px;
+}
+
+main.iot-main .how-we-do-it .path > div a,
+main.iot-main .action-analytics .path > div a {
+    color: rgb(46, 180, 213);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+main.iot-main .how-we-do-it .path > div a > img ,
+main.iot-main .action-analytics .path > div a > img {
+    padding-right: 10px;
+}
+
+main.iot-main .bbtt {
+
+    padding-top: 40px!important;
+    padding-bottom: 40px!important;
+}
+
+main.iot-main .bbtt img {
+    width: 100%;
+    margin: 0 auto;
+    display: block;
+}
+
+/**********************
+    QSR page
+***********************/
+main.qsr-main .qsr-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 150px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.qsr-main .qsr-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+main.qsr-main .qsr-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.qsr-main .qsr-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5.56%;
+}
+
+main.qsr-main .about-qsr-solutions {
+    padding: 40px 0;
+    padding-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main.qsr-main .about-qsr-solutions p {
+    line-height: 27px;
+    font-size: 17px;
+}
+
+main.qsr-main .service-offering,
+main.qsr-main .case-studies {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+main.qsr-main .service-offering h2,
+main.qsr-main .case-studies h2 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+main.qsr-main .service-offering .path,
+main.qsr-main .case-studies .path {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+main.qsr-main .service-offering .path > div,
+main.qsr-main .case-studies .path > div {
+    width: 265px;
+    height: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+main.qsr-main .case-studies .path > div {
+    width: 345px;
+}
+
+main.qsr-main .service-offering .path > div > img,
+main.qsr-main .case-studies .path > div > img {
+    width: 100%;
+}
+
+main.qsr-main .service-offering .path > div h4,
+main.qsr-main .case-studies .path > div h4 {
+    font-size: 18px;
+    padding: 0 20px;
+}
+
+main.qsr-main .service-offering .path > div p,
+main.qsr-main .case-studies .path > div p {
+    padding: 0 20px;
+    margin-bottom: 26px;
+}
+
+main.qsr-main .service-offering .path > div a,
+main.qsr-main .case-studies .path > div a {
+    color: rgb(46, 180, 213);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+main.qsr-main .service-offering .path > div a > img ,
+main.qsr-main .case-studies .path > div a > img {
+    padding-right: 10px;
+}
+
+/***********************
+    retail page
+*********************/
+main.retail-main .retail-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    padding: 150px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.retail-main .retail-banner h1  {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+main.retail-main .retail-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.retail-main .retail-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5.56%;
+}
+
+main.retail-main .about-retail-solutions {
+    padding: 40px 0;
+    padding-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main.retail-main .about-retail-solutions p {
+    line-height: 27px;
+    font-size: 17px;
+}
+
+main.retail-main .service-offering,
+main.retail-main .case-studies {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+main.retail-main .service-offering h2,
+main.retail-main .case-studies h2 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+main.retail-main .service-offering .path,
+main.retail-main .case-studies .path {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+main.retail-main .service-offering .path > div,
+main.retail-main .case-studies .path > div {
+    width: 265px;
+    height: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+main.retail-main .case-studies .path > div {
+    width: 345px;
+}
+
+main.retail-main .service-offering .path > div > img,
+main.retail-main .case-studies .path > div > img {
+    width: 100%;
+}
+
+main.retail-main .service-offering .path > div h4,
+main.retail-main .case-studies .path > div h4 {
+    font-size: 18px;
+    padding: 0 20px;
+}
+
+main.retail-main .service-offering .path > div p,
+main.retail-main .case-studies .path > div p {
+    padding: 0 20px;
+    margin-bottom: 26px;
+}
+
+main.retail-main .service-offering .path > div a,
+main.retail-main .case-studies .path > div a {
+    color: rgb(46, 180, 213);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+main.retail-main .service-offering .path > div a > img ,
+main.retail-main .case-studies .path > div a > img {
+    padding-right: 10px;
+}
+
+/********************
+    telcom page
+********************/
+main.telcom-main .telcom-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    padding: 150px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.telcom-main .telcom-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 48px;
+    margin-left: 5%;
+}
+
+main.telcom-main .telcom-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.telcom-main .telcom-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5.56%;
+}
+
+main.telcom-main .about-telcom-solutions {
+    padding: 40px 0;
+    padding-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main.telcom-main .about-telcom-solutions p {
+    line-height: 27px;
+    font-size: 17px;
+}
+
+main.telcom-main .service-offering,
+main.telcom-main .case-studies {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+main.telcom-main .service-offering h2,
+main.telcom-main .case-studies h2 {
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+main.telcom-main .service-offering .path,
+main.telcom-main .case-studies .path {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+main.telcom-main .service-offering .path > div,
+main.telcom-main .case-studies .path > div {
+    width: 345px;
+    height: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+main.telcom-main .service-offering .path > div > img,
+main.telcom-main .case-studies .path > div > img {
+    width: 100%;
+}
+
+main.telcom-main .service-offering .path > div h4,
+main.telcom-main .case-studies .path > div h4 {
+    font-size: 18px;
+    padding: 0 20px;
+}
+
+main.telcom-main .service-offering .path > div p,
+main.telcom-main .case-studies .path > div p {
+    padding: 0 20px;
+    margin-bottom: 26px;
+}
+
+main.telcom-main .service-offering .path > div a,
+main.telcom-main .case-studies .path > div a {
+    color: rgb(46, 180, 213);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+main.telcom-main .service-offering .path > div a > img ,
+main.telcom-main .case-studies .path > div a > img {
+    padding-right: 10px;
+}
+
+
+/***************************
+    digital page
+*************************/
+
+main.digital-main .digital-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    padding: 150px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.digital-main .digital-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.digital-main .digital-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 48px;
+    margin-left: 5%;
+}
+
+main.digital-main .digital-banner p {
+    color: #fff;
+    width: 30%;
+    margin-left: 5%;
+}
+main>div>p
+{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+main.digital-main .about-digital-solutions {
+    padding: 40px 0;
+    padding-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main.digital-main .about-digital-solutions p {
+    line-height: 27px;
+    font-size: 17px;
+}
+
+main.digital-main .what-we-do {
+    background: rgb(247, 247, 247);
+    padding-top: 40px!important;
+    padding-bottom: 40px!important;
+}
+
+main.digital-main .what-we-do .contents {
+
+    display: flex;
+        align-items: center;
+}
+
+main.digital-main .what-we-do .contents div:first-child img {
+    width: 430px;
+}
+
+main.digital-main .what-we-do .contents div:nth-child(2) {
+    padding-left: 30px;
+}
+
+main.digital-main .what-we-do .contents h2 {
+    margin: 0;
+    font-size: 40px;
+    margin-bottom: 30px;
+    margin-top: 0px;
+}
+
+
+main.digital-main .what-we-do .contents h3 {
+    font-size: 30px;
+    margin: 0;
+    margin-top: 10px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    line-height: 40px;
+}
+main.digital-main .what-we-do .contents p
+{
+    margin-bottom: 20px;
+}
+main.digital-main .what-we-do .contents a {
+    display: block;
+    color: rgb(46, 180, 213);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+main.digital-main .how-we-do-it {
+    padding-top: 40px!important;
+    padding-bottom: 40px!important;
+}
+
+main.digital-main .how-we-do-it h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+main.digital-main .how-we-do-it p {
+
+    padding-top: 20px;
+    width: 49%;
+ display: inline-block;
+}
+main.digital-main .how-we-do-it p:nth-child(1)
+{
+	padding-right: 5%;
+}
+main.digital-main .how-we-do-it img {
+    width: 100%;
+    max-width: 1300px;
+}
+
+main.digital-main .how-we-do-it button {
+    
+    background: #21abc8;
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    font-weight: bolder;
+    animation-name: btn;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    transform: scale(1);
+    transition-timing-function: linear;
+     padding: 10px 20px;
+}
+@keyframes btn
+{
+0% {
+    transform: scale(1);
+}
+50% {
+    transform: scale(1.1);
+}
+}
+
+/*main.digital-main .digital-engagement {
+    padding: 40px 0;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 1300px;
+}
+*/
+
+main.digital-main .digital-engagement h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+main.digital-main .enablers {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+main.digital-main .enablers > figure {
+    width: 15.8%;
+    margin:0px;
+    text-align: center;
+    margin-top: 40px;
+    margin-right: 1%;
+}
+main.digital-main .enablers > figure:last-child
+{
+margin-right: 0px;
+}
+main.digital-main .enablers > figure img
+{
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+}
+
+main.digital-main .enablers > figure figcaption {
+    font-weight: 700;
+    font-size: 16px;
+    margin-top: 14px;
+}
+
+
+
+/********************
+    about page
+**********************/
+main.about-main .banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 100px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.about-main .banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.about-main .banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    padding: 100px 0;
+    margin: 0 auto;
+    font-size: 60px;
+}
+
+main.about-main .page-desc {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+main.about-main .page-desc h2 {
+    text-align: center;
+    font-size: 36px;
+}
+
+main.about-main .page-desc div {
+    display: flex;
+    justify-content: center;
+}
+
+main.about-main .page-desc div p {
+padding-left: 80px;
+    margin: 0;
+    font-size: 18px;
+    width: 52%;
+    align-self: center;
+}
+
+main.about-main .journey {
+    background: url('images/about/img-journey-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    padding-bottom: 100px;
+}
+
+main.about-main .journey .contents {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 60px 0;
+    padding-bottom: 110px;
+}
+
+main.about-main .journey .contents h2 {
+    color: #fff;
+    font-size: 40px;
+}
+
+main.about-main .journey .years .year {
+    /* width: 300px; */
+    height: 338px;
+    border-radius: 10px;
+    background: #fff;
+    margin-right: 20px;
+    padding: 20px 30px;
+}
+
+main.about-main .journey .years .year h4 {
+    font-size: 20px;
+    color: rgb(26, 180, 216);
+    border-bottom: solid 1px rgb(46, 180, 213);
+    width: 50px;
+    margin: 0;
+    margin-top: 13px;
+}
+
+main.about-main .journey .years .year p {
+    font-size: 17px;
+}
+
+main.about-main .journey .years .even {
+    transform: translateY(70px);
+    margin-bottom: 86px;
+}
+
+main.about-main .journey .years button.slick-prev,
+main.about-main .journey .years button.slick-next {
+    color: #fff;
+    border: 0;
+    outline: none;
+    transition: all 0.6s;
+    opacity: 1;
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+}
+
+main.about-main .journey .years button#prev,
+main.about-main .journey button#next {
+    color: #fff;
+    border: 0;
+    outline: none;
+    transition: all 0.6s;
+    opacity: 1;
+    width: 60px;
+    height: 60px;
+    border-radius: 60px;
+}
+
+main.about-main .journey .years button.slick-next:hover,
+main.about-main .journey .years button.slick-prev:hover {
+    background: rgb(46, 180, 213);
+}
+
+main.about-main .journey .years button.slick-prev,
+main.about-main .journey button#prev {
+    /* left: 0; */
+    /* transform: translate(20px, 189px); */
+    position: absolute;
+    top: 500px;
+    left: 0;
+}
+
+main.about-main .journey .years button.slick-next,
+main.about-main .journey button#next {
+    /* right: 0; */
+    /* transform: translate(-1112px, 189px); */
+    position: absolute;
+    top: 500px;
+    left: 6%;
+}
+
+
+/*******************************
+    KM PAGE
+***************************/
+.head-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    padding: 150px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.head-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+.head-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 40px;
+    margin-left: 5%;
+}
+
+.head-banner p {
+    color: #fff;
+       width: 483px;
+    margin-left: 5%;
+}
+
+main.km-main .solution {
+    background: url('images/km/Solution-BG.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+main.km-main .solution h2 {
+    color: #fff;
+
+    margin-bottom: 20px;
+}
+
+main.km-main .solution .solutions {
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+main.km-main .solution .solutions > div {
+    background: #fff;
+    width: 18.4%;
+    height: 243px;
+    padding: 20px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-right: 2%;
+}
+main.km-main .solution .solutions > div:last-child
+{
+margin-right: 0px;
+}
+main.km-main .solution .solutions > div .contents {
+    transition: all 0.9s;
+    text-align: center;
+    margin-top: 40px;
+}
+
+main.km-main .solution .solutions > div h4 {
+    text-align: center;
+    font-size: 18.5px;
+    line-height: 26px;
+    font-weight: 600;
+    font-family: 'Oswald', sans-serif;
+}
+
+main.km-main .solution .solutions > div p {
+    margin-top: 130px;
+    transition: all 1s;
+}
+
+main.km-main .solution .solutions > div:hover .contents {
+    transform: translateY(-250px);
+}
+
+
+
+/*********************************
+        Contact page
+************************/
+main.contact-main .banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    padding: 240px 0;
+    position: relative;
+    z-index: -1;
+}
+
+main.contact-main .banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+main.contact-main .banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 40px;
+    margin-left: 5%;
+}
+
+main.contact-main .email-find {
+    padding-top: 50px!important;
+    padding-bottom: 50px!important;
+  display: flex;
+}
+
+main.contact-main .email-find h3 {
+    font-size: 26px;
+}
+
+main.contact-main .email-find .email {
+   
+}
+
+main.contact-main .email-find .email form {
+
+}
+
+main.contact-main .email-find .email form > input[type="text"],
+main.contact-main .email-find .email form > input[type="email"],
+main.contact-main .email-find .email form > textarea {
+    grid-column: span 1;
+    color: #000;
+    border: solid 1px rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+    padding: 16px;
+    font-family: 'Titillium Web', sans-serif;
+    transition: outline 0.4s;
+}
+
+main.contact-main .email-find .email form > input[type="text"]::placeholder,
+main.contact-main .email-find .email form > input[type="email"]::placeholder,
+main.contact-main .email-find .email form > textarea::placeholder {
+    color: #000;
+}
+
+main.contact-main .email-find .email form > input[type="text"]:focus,
+main.contact-main .email-find .email form > input[type="email"]:focus,
+main.contact-main .email-find .email form > textarea:focus {
+    outline: solid 1px rgb(46, 181, 213);
+}
+
+main.contact-main .email-find .email form > textarea {
+    grid-column: span 2;
+    height: 100px;
+    resize: none;
+}
+
+main.contact-main .email-find .email form > input[type="submit"] {
+    display: block;
+    font-family: 'Titillium Web', sans-serif;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    padding: 10px 0;
+    width: 200px;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    outline: none;
+    background: rgb(46, 180, 213);
+    box-shadow: 4px 4px 0 rgba(46, 181, 216, 0.4);
+    transition: all 0.2s;
+}
+
+main.contact-main .email-find .email form > input[type="submit"]:hover {
+    box-shadow: 7px 7px 0 rgba(46, 181, 216, 0.4);
+    cursor: pointer;
+}
+
+
+
+main.contact-main .email-find .find h4 {
+}
+
+main.contact-main .email-find .find p {
+    margin-top: 0;
+}
+
+main.contact-main .email-find .find i {
+    font-size: 30px;
+    margin-right: 13px;
+    opacity: 0.5;
+    transition: all 0.4s;
+    color: #7f7f7f;
+}
+
+main.contact-main .email-find .find i:hover {
+    opacity: 1;
+}
+
+main.contact-main .map {
+    width: 100%;
+
+
+}
+
+main.contact-main .map iframe {
+    width: 100%;
+    height: 477px;
+
+}
+
+.case-banner {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 200px 0;
+    position: relative;
+    z-index: -1;
+}
+
+.case-banner h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+.case-banner > img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+.case-study-banner
+{
+    padding: 0px;
+}
+.flexible {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.career_new
+{
+    padding: 0px
+}
+.case_text
+{
+    width: 87%;
+    background: #fff;
+    position: relative;
+    margin: 0px auto;
+    bottom: 48px;
+    padding: 14px;
+      box-shadow: 1px 1px 10px #e6e6e6;
+}
+.case-study-single
+{
+    width: 40%;
+    margin-right: 5%;
+    margin-top: 5%;
+
+}
+.case-study-single .case_text a:nth-child(2)
+{
+text-transform: uppercase;
+font-size: 16px;
+color: #1ab4d8;
+    font-weight: 600;
+}
+.case-study-single a:hover
+{
+    text-decoration: none;
+}
+.case-study-single a img
+{
+    padding-right: 5px;
+}
+.case-study-single:nth-child(2n)
+{
+    margin-right: 0px;
+}
+.case-study-single>img
+{
+width: 100%;
+}
+.case-study-single h3
+{
+    font-size: 24px;
+    color: #000;
+    font-weight: 600;
+
+    text-decoration: none;
+
+}
+
+.career_new {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    width: 100%;
+    margin: 0 auto;
+    /* height: 394px; */
+    padding: 200px 0;
+    position: relative;
+    z-index: -1;
+}
+
+.career_new h1 {
+    color: #fff;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+.career_new> img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+/*
+.career_new
+{
+    padding:180px 0px;
+}
+.career_new h1
+{
+    text-align: center;
+    color: #fff;
+    font-size: 60px;
+    background-color: rgba(255,255,255,.2);
+    width: 300px;
+    border: 1px solid #fff;
+    margin:0px auto;
+    padding:20px;
+}*/
+.career_new_text, .career_life, .career_benefits, .career_meet_the_team, .career_job, main.digital-main .what-we-do, main.digital-main .how-we-do-it, main.bpm-main .expertise .expertises, main.iot-main .expertise .expertises, main.iot-main .how-we-do-it,main.iot-main .action-analytics, main.iot-main .bbtt,.transform-values,  .privacy_policy, .footer-inner, main.bfsi-main .service-offering, main.bfsi-main .case-studies, .listing, .industry_listing, .about_award, .award_cred, .km-main .solution, .knowmax_experience, .knowmax_video_tab, .become_partner, .partner_industries, main .achievements .achieved, main.blog-main .blogs, .gallery_header, .ksoft_about, .accelerate_cta, .company_awards
+{
+    padding:0px 87px;
+    max-width: 1600px;
+    margin:0px auto;
+}
+.privacy_policy
+{
+    margin-top: 30px;
+}
+.thank_you
+{
+    text-align:center;
+    margin-top: 40px;
+}
+.career_new_text p
+{
+    font-size: 22px;
+    text-align:center;
+    color: #000;
+    padding:30px 0px;
+}
+.career_job_single
+{
+    width: 30%;
+    margin-right: 3%;
+    background: #fff;
+    box-shadow: 0px 0px 12px #dedede;
+    text-align: center;
+    margin-top: 3%;
+    margin-bottom: 4%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.career_job_single img
+{
+    width: 100%
+}
+.career_job_single h2
+{
+    color: #1ab4d8;
+}
+.career_job_single h3
+{
+    font-size: 18px;
+    margin-bottom: 20px
+}
+.career_job_single:nth-child(3n)
+{
+    margin-right: 0px;
+}
+
+.career_meet_the_team p
+{
+font-size: 20px;
+color: #000;
+text-align:left;
+padding-top: 20px;
+padding-bottom: 20px;
+}
+.career_meet_the_team
+{
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.career_meet_the_team h1
+{
+    text-align: left;
+}
+.career_meet_the_team span
+{
+    color: #1cb5d8;
+    font-size: 16px;
+
+}
+
+.career_meet_the_team .item h5
+{
+font-size: 16px;
+}
+.career_benefits
+{
+    padding:50px 87px;
+    color: #fff;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.career_benefits h2
+{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.career_benefits p
+{
+    font-size: 24px;
+    margin-top: 5px;
+}
+.career_benefits .apply_now
+{
+  cursor: pointer;
+    color: #000;
+    background: #fff;
+    display: inline-block;
+    width: 100%;
+    max-width: 145px;
+    padding: 10px 0;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 400;
+    font-size: 20px;
+    font-family: 'Oswald';
+    padding: 14px 0px;
+}
+.career_benefits .apply_now:hover
+{
+    text-decoration: none;
+color: #000;
+}
+.career_benefits_single {
+    width: 23%;
+    text-align: center;
+    margin-right: 2%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.career_benefits h1
+{
+    margin-bottom: 40px;
+}
+.career_benefits_single p
+ {
+font-size: 18px;
+padding-top: 20px;
+ }
+.career_life .owl-carousel .owl-item img
+{
+width: auto;
+}
+.career_life h1
+{
+    margin-bottom: 40px;
+}
+.leverage
+{
+padding-top: 30px;
+padding-bottom: 30px;
+}
+.leverage_left, .leverage_right
+{
+    width: 55%;
+}
+.leverage_left
+{
+    align-self: center;
+    padding-right: 10%;
+    width: 45%;
+}
+.leverage_left h1
+{
+    font-size: 38px;
+    line-height: 50px;
+}
+.leverage_right img
+{
+    width: 100%;
+}
+
+.navbar-fixed {
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    z-index: 99;
+    padding: 0px;
+}
+
+.btn-hello
+{
+    box-shadow: 2.5px 4.3px 13px 0 rgba(0, 0, 0, 0.28);
+    background: #fff;
+    color: #515FCB;
+    font-size: 15px;
+    border: 0px;
+    text-transform: uppercase;
+    padding: 6px 20px;
+    -webkit-transition-duration: 0.8s;
+    margin-left: 10px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+.btn-hello:hover
+{
+color: #515FCB;
+}
+.btn-hello:active
+{
+      background:#fff;
+
+}
+.push-down {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    font-weight: 400;
+    text-align: center;
+    background: #fff;
+    color: #fff;
+    padding: 8px;
+    font-size: 18px;
+    animation: down 0.3s forwards;
+    animation-delay: 0s;
+    margin-top: -100px;
+    box-shadow: 1px 1px 1px 0px #a0a0a0;
+    display: block;
+    font-family: 'Oswald', sans-serif;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-transform: uppercase;
+  }
+    #body {
+    margin: 0;
+    padding: 0;
+    background: #e3e3e3;
+    position: relative;
+    transition: all 0.3s;
+    z-index: 99999;
+    display: none;
+
+  }
+  @keyframes down
+  {
+  0% {
+    margin-top: -100px;
+}
+100% {
+    margin-top: 0;
+}
+}
+#close_bar
+{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    position: absolute;
+    margin-left: 28%;
+    margin-top: 5px;
+    font-size: 17px;
+    cursor: pointer;
+    color: #fff;
+}
+#open_bar
+{
+  font-family: 'Oswald', sans-serif;
+    text-decoration: none;
+    font-size: 23px;
+    color: #000;
+    cursor: pointer;
+    transform: rotate(-90deg);
+    top: 2px;
+    position: fixed;
+    right: 30px;
+    z-index: -1;
+}
+
+.footer_copyright {
+    padding: 10px 15px;
+    background: #000;
+    padding-top: 15px;
+}
+.footer_copyright p {
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+}
+
+.back_privacy {
+    padding: 16px;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    background:rgba(35, 35, 35, 0.9);
+    z-index: 99999999999999999!important;
+    box-shadow: 1px 1px 6px #eee;
+    margin: auto;
+    opacity: 0;
+    border-radius: 0px;
+    animation-name: slideup;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+    animation-delay:1s;
+}
+@keyframes slideup
+{
+    100%
+    {
+opacity:1;
+}
+}
+.privacy_text {
+    padding-top: 7px;
+    color: #fff;
+    text-align: center;
+    font-size: 15px;
+    width: 70%;
+}
+.privacy_text_right {
+    width: 30%;
+}
+.btn-got {
+    background: #18b5d8;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 10px 15px;
+}
+.btn-privacy {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: underline;
+    margin-left: 10px;
+}
+.contact_form input[type=text], .contact_form input[type=email], .contact_form input[type=tel], .contact_form select
+{
+	width:100%;
+	background: none;
+    border-radius: 0px;
+    border: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid rgba(10, 23, 72, 0.4);
+    display: inline-block;
+    padding: 10px 15px;
+    margin-left: 0px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 600;
+}
+.contact_form .col-md-4, .contact_form .col-md-8
+{
+    margin-bottom: 15px;
+}
+.contact_form textarea
+{
+	margin-top: 25px;
+    width: 100%;
+    height: 140px;
+    border: 1px solid rgba(10, 24, 74, .4);
+    background: none;
+	resize:none;
+	padding-top: 10px;
+    padding-left: 10px;
+}
+.contact_form input[type=submit] {
+    box-shadow: 2.5px 4.3px 13px 0 rgba(0, 0, 0, 0.28);
+    background-color:  rgb(26, 180, 216);
+    padding: 11px 80px;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    border: 0px;
+	margin-left:15px;
+	margin-top:15px;
+}
+.contact_form .col-md-12
+{
+	padding:0px;
+}
+.contact_form textarea::placeholder, .contact_form input::placeholder
+{
+
+   font-size: 16px;
+   font-weight: 500;
+   color: rgba(39, 54, 122, 0.4);
+
+}
+.contact_form span.wpcf7-list-item
+{
+	width:28%;
+}
+.contact_form input[type=checkbox], input[type=radio]
+{
+    margin-right: 5px;
+    transform: translateY(2px);
+}
+div.wpcf7-response-output
+{
+	border:0px!important;
+}
+
+.career_job a
+{
+background: rgb(26, 180, 216);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    border: none;
+    padding: 9px 12px;
+    outline: 0px;
+    border-radius: 0px;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-top: 10px;
+    font-weight: 600;
+    text-align: center;
+  }
+  .career_job .modal-header h2
+  {
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+  .modal-header
+  {
+    border:0px;
+  }
+  .career_job .modal-body .col-md-12
+  {
+    border-bottom: 1px solid #d2d1d1;
+    padding: 0px;
+  }
+   .career_job .modal-body .col-md-4
+   {
+    padding-top: 26px;
+    text-align: center;
+  }
+    .career_job .modal-body h3
+    {
+        font-size: 16px;
+        font-weight: 600;
+        margin-top: 20px;
+        margin-bottom: 10px;
+
+    }
+      .career_job .modal-body
+      {
+          padding: 0px 15px;
+      }
+    .career_job .modal-body h2
+    {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #afafaf;
+    margin-bottom: 10px;
+    font-family: 'Titillium Web', sans-serif;
+    text-transform: inherit;
+  }
+  .career_job .modal-content
+  {
+    padding-bottom: 30px;
+    float: left;
+    width: 100%;
+  }
+.case_study_listing .case_study_listing_single_image
+{
+    height: 300px;
+}
+.boost .case_study_listing_single_image
+{
+    height: 500px;
+}
+   .case_study_listing_single_image
+    {
+    height: 200px;
+    overflow: hidden;
+    text-align: center;
+    border-radius: 8px
+  }
+/* CS */
+#myModalcs #downbro {
+    text-align: center;
+    box-shadow: 2.5px 4.3px 13px 0 rgba(0, 0, 0, 0.28);
+    background-color: rgb(26, 180, 216);
+    font-size: 14px;
+    color: #fff;
+    text-transform: uppercase;
+    border: 0px;
+    padding: 12px 24px;
+    font-weight: 500;
+    margin-top: 20px;
+    border-radius: 0px;
+}
+#myModalcs .modal-content
+{
+padding: 0px;
+}
+#myModalcs .modal-header
+{
+  height: auto;
+}
+ .back-text-modal
+  {
+    background: #066BA1;
+    color: #fff;
+  }
+  .back-text-modal h1
+  {
+       font-size: 16px;
+    line-height: 23px;
+    text-align: center;
+    padding: 20px;
+    margin: 0px;
+  }
+  #myModalcs .modal-dialog
+  {
+        width: 800px;
+  }
+   #myModalcs .case-study-modal-left h1
+   {
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    line-height: 30px;
+   }
+   .case-study-modal-left h2
+   {
+        font-size: 16px!important;
+    font-weight: 600;
+    margin-bottom:10px;
+   }
+   .case-study-modal-left 
+   {
+    font-size: 13px!important;
+   }
+   .modal-content
+   {
+    box-shadow: none;
+    border:0px;
+   }
+   .modal-overview img
+   {
+    width: auto!important;
+   }
+   .modal-body {
+    padding: 0px 15px;
+}
+   .modal-overview h1
+   {
+    color: #000;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+   }
+   #myModalcs .close
+   {
+       background: #1ab4d8;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    opacity: 1;
+    color: #fff;
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: -15px;
+    margin-right: 0px;
+    position: absolute;
+    right: 0px;
+    z-index: 2;
+    font-family: 'Titillium Web', sans-serif;
+  }
+    #myModalcs .modal-body .modal-overview .col-md-6:nth-child(odd)
+    {
+      padding-right: 10px;
+    }
+    .modal-overview p
+    {
+    font-size: 12px!important;
+    font-weight: 600;
+    color: #272727;
+    margin-top: 10px!important;
+    }
+
+     #myModalcs .modal-body .modal-overview .col-md-6
+     {
+      padding: 0px;
+      margin-bottom: 10px;
+     }
+     #myModalcs .modal-body
+     {
+      display: flex;
+     }
+
+   #myModalcs div.wpcf7-validation-errors, div.wpcf7-acceptance-missing
+   {
+    display: none!important;
+   }
+
+  #myModalcs textarea
+  {
+    height: 63px;
+    width: 100%;
+    border: 0px;
+    border-bottom: 1px solid rgba(10, 24, 74, .4);
+    background: none;
+    resize: none;
+    padding-top: 10px;
+    padding-left: 15px;
+    border-radius: 0px;
+    box-shadow: none;
+    font-size: 14px;
+  }
+ #myModalcs .modal-header
+  {
+    padding: 0px;
+  }
+ /* #myModalcs .modal-content, #myModalcs .modal-body
+  {
+    float: left;
+  }*/
+
+  #myModalcs .modal-overview
+  {
+    padding: 20px!important;
+    background-color: #F1F9FC!important;
+  }
+  .modal-overview h5
+  {
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 20px;
+  }
+.case-study-modal-left
+{
+      background: #1ab4d8;
+          color: #fff;
+    padding: 20px!important;
+}
+.case-study-key-features
+{
+  display: none;
+}
+.case-study-modal-left-img
+{
+  text-align: center;
+  height: 200px;
+  overflow: hidden;
+}
+.case-study-modal-left-img img
+{
+  width: 100%!important;
+  display: inline-block;
+  height: auto;
+}
+.case-study-key-single
+{
+  width: 30%;
+  margin-right: 4%;
+  text-align: left;
+}
+.case-study-key-single:last-child
+{
+margin-right: 0px;
+}
+.case-study-modal-left p
+{
+  font-size: 13px!important;
+}
+#myModalcs input[type=text], #myModalcs input[type=email], #myModalcs input[type=tel], #myModalcs select {
+    width: 100%;
+    background: none;
+    border-radius: 0px;
+    border: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid rgba(10, 23, 72, 0.4);
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px 0px;
+    margin-left: 0px;
+    color: #000;
+    font-size: 14px;
+    font-weight: 400;
+}
+.c_auto
+{
+  cursor: auto;
+}
+.case_study_listing_single_image img {
+    max-width: 100%;
+    height: auto;
+    display: inline-block;
+}
+.case_study_listing_single p
+{
+      font-size: 18px;
+    line-height: 21px;
+    color: #000;
+    height: 63px;
+    padding-top: 10px;
+}
+.case-study-key-single img
+{
+  width: 40px!important;
+}
+.case-study-key-single p
+{
+padding-bottom: 0px;
+    margin-bottom: 5px!important;
+    margin-top: 5px!important;
+}
+span.wpcf7-not-valid-tip
+{
+ /* display: none;
+*/
+font-size: 12px;
+}
+.wpcf7-response-output
+{
+  margin-top: 10px!important;
+  margin-bottom: 0px!important;
+}
+.head-extra-pd
+{
+padding: 220px 0px;
+}
+
+.post-img
+{
+    height: 170px;
+    overflow: hidden;
+}
+.cs-width
+{
+    width: 29.4%!important;
+        margin-right: 5.9%!important;
+}
+
+.postapply {
+    font-size: 30px;
+    margin-top: 30px;
+    color: #353535;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+.jobDetails .row {
+    margin: 13px 0;
+}
+.jobDetails strong {
+    font-size: 17px;
+    font-weight: 600;
+}
+.jobDetails .col-md-9 {
+    font-size: 17px;
+}
+.applyform input[type='text'], .applyform input[type='email'], .applyform input[type='tel'] {
+    border: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid rgba(10, 23, 72, 0.4);
+    border-radius: 0px;
+    font-size: 16px;
+    margin-bottom: 30px;
+    background: none;
+}
+.applyform textarea {
+    box-shadow: none;
+    border: 1px solid rgba(10, 23, 72, 0.4);
+    border-radius: 0px;
+    height: 100px;
+    resize: none;
+    font-size: 16px;
+    margin-bottom: 30px;
+    background: none;
+}
+.applyform input[type=submit] {
+    box-shadow: 2.5px 4.3px 13px 0 rgba(0, 0, 0, 0.28);
+    background:rgb(26, 180, 216);
+    padding: 11px 80px;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    border: 0px;
+    margin-top: 15px;
+}
+#jobApplyFor {
+    border: 0px;
+    color: #000;
+    background: #73c3d696;
+}
+.why-should
+{
+	    box-shadow: 2.5px 4.3px 13px 0 rgba(0, 0, 0, 0.28);
+    background: rgb(26, 180, 216);
+    color: #fff;
+    font-size: 17px;
+    border: 0px;
+    text-transform: uppercase;
+    padding: 6px 20px;
+    -webkit-transition-duration: 0.8s;
+    text-transform: uppercase;
+        padding: 12px 14px;
+}
+.why-should:hover
+{
+color: #fff;
+text-decoration: none;
+}
+.c_ta
+	{
+		margin-left:10px;
+
+	}
+	.expertise p.cta2
+	{
+		margin-top: 70px;
+	}
+	.expertise p a
+	{
+	text-transform: uppercase;
+    border: 1px solid #fff;
+    color: rgb(255, 255, 255);
+    background: #ffffff14;
+    box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.2);
+        padding: 9px 30px;
+	}
+	.expertise p a:hover
+	{
+		text-decoration:none;
+	}
+
+.list_img
+{
+    width: 50%;
+}
+.list_text
+{
+    width: 50%;
+    padding-left: 50px;
+}
+.list_full a
+{
+    color: rgb(46, 180, 213);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+.list_full a img
+{    padding-right: 10px;
+}
+.list_full
+{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.list_text h2
+{
+    margin-bottom: 10px;
+}
+.list_text p
+{
+line-height: 25px;
+ margin-bottom: 20px;
+}
+.list_full:nth-child(2n) .list_img
+{
+order:2;
+}
+.list_full:nth-child(2n) .list_text
+{
+ padding-left: 0px;
+ padding-right: 50px;
+}
+.industry_listing
+{
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.office_img img
+{
+width: 100%!important;
+}
+
+.industry_left
+{
+    width: 30%;
+    margin-right: 3%;
+}
+.industry_right
+{ 
+    width: 30%;
+    margin-left: 3%;
+}
+.industry_center
+{
+    width: 33%;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    height: 430px;
+}
+.industry_center img
+{
+    display: inline-block;
+    width: 100%
+}
+.ins1
+{
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+
+.industry_left a:nth-child(2) .ins1, .industry_right a:nth-child(2) .ins1
+{
+margin-top: 30px;
+}
+
+
+.industry_text
+{
+    transition-duration: .8s;
+     padding: 20px;
+    background: rgba(26, 180, 216, 0.8);
+    color: #fff;
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    height: 0%;
+    opacity: 0;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.industry_text h2
+{
+    margin-top: 0px;
+    margin-bottom: 10px;
+         align-self: flex-end;
+         width: 100%;
+}
+.ins_hover:hover .industry_text
+{
+transition-duration: .8s;
+opacity: 1;
+height: 100%;
+    top: 0%;
+}
+.brochure_all
+{
+    color: #000;
+    background: #fff;
+    display: block;
+    text-align: center;
+    padding: 13px 20px;
+    box-shadow: 4px 4px 0 rgba(255, 255, 255, 0.5);
+    font-weight: bolder;
+    text-decoration: none;
+    font-size: 14px;
+    border: 0px;
+    margin-left: 5%;
+    margin-top: 20px;
+}
+#myModalbrochure input[type='text'], #myModalbrochure input[type='email'], #myModalbrochure input[type='tel'], #myModalbrochure select {
+    border: 0px;
+    border-bottom: 1px solid rgba(10,24,74,.4);
+    box-shadow: none;
+    border-radius: 0px;
+}
+#myModalbrochure textarea {
+    resize: none;
+    border: 1px solid rgba(10,24,74,.4);
+    border-radius: 0px;
+    height: 80px;
+}
+
+#myModalbrochure .wpcf7-submit
+{
+    background: rgb(26, 180, 216);
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px 30px;
+    box-shadow: 5px 5px 0 rgba(26, 180, 216, 0.3);
+    font-weight: 600;
+    padding: 8px 30px;
+    margin-top: 10px;
+    border-radius: 0px;
+}
+
+#myModalbrochure .col-md-12 {
+    margin-bottom: 15px;
+}
+#myModalbrochure .modal-title
+{
+    text-align: center;
+}
+#myModalbrochure .modal-body .col-md-6 {
+    padding-left: 0px;
+}
+#myModalbrochure .modal-body .col-md-6:nth-child(2n) {
+    padding-right: 0px;
+}
+.knowmax_experience {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.knowmax_features {
+    background-color: #F2F4FF;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.knowmax_experience h1 {
+    font-size: 34px;
+    color: #000;
+    font-weight: 600;
+}
+.knowmax_experience p {
+    color: #000;
+    font-size: 18px;
+}
+.knowmax_experience_single {
+    width: 30%;
+    margin-right: 5%;
+    padding-top: 40px;
+}
+.knowmax_experience_single_image {
+    text-align: left;
+}
+
+.knowmax_experience_single_image img
+{
+
+  padding-top: 20px;
+}
+.knowmax_experience_single h2
+{
+  font-size: 20px;
+    color: #000;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.knowmax_experience_single:last-child
+{
+    margin-right: 0px
+}
+.knowmax_video_tab
+{
+margin-top: 35px;
+}
+.knowmax_video_tab h2
+{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.knowmax_video_tab #tabs 
+{
+    border: 0px;
+}
+.knowmax_video_tab #tabs li
+{
+    border: 0px;
+    font-size: 17px;
+    display: inline-block;
+    float: none;
+    background: none;
+    font-family: 'Titillium Web', sans-serif;
+}
+.gallery_header #tabs li
+{
+    border: 0px;
+    font-size: 17px;
+    display: inline-block;
+    float: none;
+    background: none;
+    font-family: 'Titillium Web', sans-serif;
+    text-transform: uppercase;
+}
+.gallery_header #tabs ul {
+    text-align: center;
+    background: #fff;
+    border: 0px;
+}
+.gallery_header #tabs {
+    border: 0px;
+}
+.gallery_header .ui-state-active a {
+    background: none;
+    color: #1AB4D8!important;
+    font-weight: 600;
+    border-bottom: 3px solid #1ab4da;
+}
+/*.gallery a {
+    width: 22%;
+    margin-right: 3%;
+    list-style-type: none;
+    display: inline-block;
+    margin-bottom: 3%;
+}*/
+.gallery_header .ui-tabs .ui-tabs-panel
+{
+    width: 100%;
+    padding: 20px 0px;
+}
+.gallery_header
+{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+/*.gallery a:nth-child(4n), .gallery_header a:last-child {
+    margin-right: 0%;
+}
+.gallery a img
+{width: 100%;}*/
+.knowmax_video_tab ul
+{
+text-align: center;
+background: #fff;
+border: 0px;
+
+}
+
+.knowmax_video_tab .ui-state-active:focus, .knowmax_video_tab .ui-state-active:visited
+{
+    outline: 0px!important;
+}
+.ui-tabs-panel
+{
+        padding-top: 25px;
+}
+.knowmax_video_tab .ui-state-active a
+{
+    background: none;
+    color: #1AB4D8!important;
+    font-weight: 600;
+    border-bottom: 3px solid #1ab4da;
+
+}
+.ui-tabs-panel 
+{
+    width: 75%;
+    margin:auto;
+}
+.become_partner_banner_left
+{
+width: 50%;
+padding-right: 10%;
+}
+.become_partner_banner_right
+{
+    width: 50%;
+}
+.become_partner_banner_single
+{
+    width: 215px;
+    margin-right: 7%;
+    text-align: center;
+    box-shadow: 0px 0px 8px #b5b5b5;
+    margin-bottom: 30px;
+    padding: 15px 25px;
+}
+
+.become_partner_banner_left p
+{
+        font-size: 18px;
+}
+.become_partner_banner_right h2
+{
+    margin-bottom: 40px;
+}
+.become_partner_banner_single h3
+{
+margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.become_partner_banner_left a
+{
+    background: rgb(26, 180, 216);
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 0 rgba(26, 180, 216, 0.3);
+    font-weight: 600;
+    margin-top: 18px;
+    float: left;
+    font-size: 18px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.become_partner_banner_left h2
+{
+}
+.become_partner_banner_single:nth-child(even)
+{
+    margin-right: 0%;
+}
+.award_cred_single{ width: 22.7%; margin-right: 3%; text-align: center; }
+.award_cred_single:last-child{ margin-right: 0px; }
+.award_cred_single h3{ font-size: 48px;font-weight: 600;    margin-bottom: 10px;}
+.award_cred_single p{ font-size: 22px; color: #1ab4d8; font-weight: 600;}
+.award_cred{padding-top: 80px; padding-bottom: 80px;}
+
+.ui-tabs-vertical { width: 100%; }
+  .ui-tabs-vertical .ui-tabs-nav { padding: .2em .1em .2em .2em; float: left; width: 12em; }
+  .ui-tabs-vertical .ui-tabs-nav li { clear: left; width: 100%; border-bottom-width: 1px !important; border-right-width: 0 !important; margin: 0 -1px .2em 0; }
+  .ui-tabs-vertical .ui-tabs-nav li a { display:block; }
+  .ui-tabs-vertical .ui-tabs-nav li.ui-tabs-active { padding-bottom: 0; padding-right: .1em; border-right-width: 1px; }
+  .ui-tabs-vertical .ui-tabs-panel { padding: 1em; float: right; width: 50%;}
+.partner_industries .ui-tabs .ui-tabs-nav li
+{
+    background: #F7F7F7;
+    border: 0px;
+    font-size: 22px;
+    font-family: 'Titillium Web', sans-serif;
+    margin-bottom: 10px;
+}
+.partner_industries .ui-tabs .ui-tabs-nav
+{
+        background: none;
+    border: 0px;
+    width: 50%;
+}
+.partner_industries .ui-widget.ui-widget-content
+{
+border: 0px;
+}
+.partner_industries .ui-tabs .ui-tabs-nav .ui-tabs-anchor
+{
+    width: 100%;
+    display: block;
+    font-weight: 600;
+    color: #000;
+    padding: 15px;
+}
+.partner_industries .ui-tabs .ui-tabs-nav li.ui-tabs-active
+{
+margin-bottom: 10px;
+ border-bottom: 3px solid #1AB4D8!important;
+}
+
+.partner_industries .ui-tabs .ui-tabs-nav li:focus, .partner_industries .ui-tabs .ui-tabs-nav li a:focus
+{
+border:0px!important;
+outline: 0px!important;
+}
+.partner_industries .ui-tabs .ui-tabs-panel
+{
+    padding-top: 5px;
+    height: 342px;
+    overflow: hidden;
+}
+.partner_industries
+{
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+.partner_industries h2
+{
+    margin-bottom: 40px;
+    margin-top: 0px;
+    text-align: left;
+    font-size: 34px;
+}
+.second_cta
+{
+    margin-left: 15px!important;
+}
+#myModalcontact .modal-title
+{
+text-align: center;
+}
+#myModalcontact .modal-body
+{
+padding-left: 54px;
+    padding-top: 15px;
+}
+#myModalcontact .modal-body
+{
+    padding-bottom: 20px;
+}
+#myModalcontact img
+{
+    width: 30px;
+
+}
+#myModalcontact .modal-body span.cs-img
+{
+    width: 50px;
+    text-align: center;
+}
+#myModalcontact .modal-body span.cs-text
+{
+    width: 150px;
+}
+
+#myModalcontact .modal-content
+{
+    width: 300px;
+    margin: auto;
+}
+#become_partner input[type='text'], #become_partner input[type='email'], #become_partner input[type='tel'], #become_partner select {
+    border: 0px;
+    border-bottom: 1px solid rgba(10,24,74,.4);
+    box-shadow: none;
+    border-radius: 0px;
+}
+#become_partner textarea {
+    resize: none;
+    border: 1px solid rgba(10,24,74,.4);
+    border-radius: 0px;
+    height: 80px;
+}
+#become_partner .solutions .wpcf7-list-item-label {
+    font-size: 14px;
+    font-weight: 600;
+        transform: translate(5px, -2px);
+    display: inline-block;
+}
+span.wpcf7-list-item {
+    width: 50%;
+    margin: 0 0 0 0em;
+    text-align: left;
+}
+
+.solutions .form-control {
+    border: 1px solid #9da2b6;
+    border-radius: 0px;
+    height: auto;
+      margin-bottom: 20px;
+}
+#become_partner .modal-body .col-md-6 {
+    padding-left: 0px;
+    margin-bottom: 20px;
+}
+#become_partner .modal-title
+{
+    text-align: center;
+}
+#become_partner .wpcf7-submit {
+    background: rgb(26, 180, 216);
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px 30px;
+    box-shadow: 5px 5px 0 rgba(26, 180, 216, 0.3);
+    font-weight: 600;
+    padding: 8px 30px;
+    margin-top: 10px;
+    border-radius: 0px;
+    margin-bottom: 10px;
+    }
+    div.wpcf7 input[type="file"]
+    {
+         height: auto;
+    border: 1px solid #9da2b5;
+    box-shadow: none;
+    border-radius: 0px;
+    }
+.navbar-toggle .icon-bar
+{
+    color: #1ab4d8;
+    border-color: #000;
+    background-color: #000;
+}
+.navbar-toggle
+{
+/* margin-top: 3px; */
+}
+header ul#nav.hidemenu
+{
+    display: block;
+}
+.owl-prev span
+{
+    left: 0px;
+    position: absolute;
+    top: 9px;
+    font-size: 29px;
+    color: #636363;
+}
+.owl-next span
+{
+    right: 0px;
+    position: absolute;
+    top: 9px;
+    font-size: 29px;
+    color: #636363;
+}
+.what-we-offer h2
+{
+    margin-top: 0px;
+}
+main .clients
+{
+    padding-top: 60px;
+}
+.chat_inner, .siq_bR
+{
+	    bottom: 76px!important;
+}
+.chat_inner.nobottom, .siq_bR.nobottom {
+    bottom: 10px!important;
+}
+.btn-got:hover, .btn-privacy:hover
+{
+    color: #fff;
+}
+ #myModalbpm .modal-body
+    {
+    padding: 34px 50px;
+    border-radius: 5px;
+    width: 350px;
+    text-align: center;
+    margin: auto;
+    background: #fff;
+    box-shadow: 1px 21px 21px #15151529;
+    }
+    #myModalbpm .modal-content
+     {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    }
+    #myModalbpm  .modal-body a {
+    background: rgb(26, 180, 216);
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 25px;
+    box-shadow: 5px 5px 0 rgba(26, 180, 216, 0.3);
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 15px;
+}
+#myModalbpm  .modal-body p
+{    padding-top: 15px;
+}
+#myModalbpm .modal-content button
+{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    color: #000;
+    font-weight: 600;
+    font-size: 24px;
+}
+#myModalbpm .modal-body img
+{
+    display: inline-block;
+}
+.our-offerings hr
+{
+        width: 80%;
+    float: left;
+        border-top: 1px solid #eeeeee69;
+}
+.accelerate_cta
+{
+background: #18B5D8;
+/*padding-top: 50px;
+padding-bottom: 50px;*/
+    height: 200px;
+color: #fff;
+max-width: 100%;
+}
+.accelerate_cta_inner 
+{
+  position: absolute;
+    width: 100%;
+    /* align-self: center; */
+    height: 200px;
+}
+.accelerate_cta_left h2
+{
+font-size: 36px;
+font-weight: 600;
+text-align: left;
+letter-spacing: 1px;
+    word-spacing: 1px;
+    text-transform: uppercase;
+}
+.accelerate_cta_left
+{
+width: 70%;
+align-self: center;
+}
+.accelerate_cta_right
+{
+width: 30%;
+align-self: center;
+text-align: center;
+}
+.accelerate_cta_right a
+{
+        background: #fff;
+    font-size: 20px;
+    color: #000;
+    padding: 12px 40px;
+    font-weight: 600;
+    display: inline-block;
+    cursor: pointer;
+}
+#particle2 {
+  position:relative;
+  top:0;
+  right:0;
+  bottom:0;
+  left:0;
+  z-index:0; 
+  height: 200px;
+  overflow: hidden;
+      max-width: 1600px;
+    margin: auto;
+}
+#particle3 {
+  position:relative;
+  top:0;
+  right:0;
+  bottom:0;
+  left:0;
+  z-index:0; 
+  height: 200px;
+  overflow: hidden;
+      max-width: 1600px;
+    margin: auto;
+}
+.company_awards
+{
+  text-align:left;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.company_awards h2
+{
+  margin-top: 0px;
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+.company_awards p
+{
+  margin-top: 0px;
+   line-height: 25px;
+    letter-spacing: .7px;
+}
+.company_awards_full
+{
+  background: #F7F7F7;
+}
+.company_awards_full
+{
+  padding-top: 50px;
+  width: 90%;
+  margin:auto;
+}
+.company_awards_single
+{
+    background: #fff;
+    width: 200px;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 14px #eee;
+    margin-right: 4%;
+    align-self: center;
+}
+.company_awards_single:last-child
+{
+  margin-right: 0px;
+}
+
+.company_awards_single h4
+{
+    font-family: 'Oswald', sans-serif;
+    color: #1AB4D8;
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.company_awards_single p
+{
+  color: #000;
+  font-weight: 600;
+    font-size: 14px;
+    line-height: 18px;
+}
+.modal-open #myModalcs.modal
+{
+    z-index: 99999999999;
+}
+.career_life .owl-prev span
+{
+    top: 39%;
+    left: -10px;
+}
+.career_life .owl-next span
+{
+    top: 39%;
+    right: -10px;
+}
+/*************************************
+        MEDIA QUERIES
+***********************************/
+@media (max-width: 1920px) and (min-width:1520px)
+{
+main.home .what-we-offer .values div p {
+  
+    height: 94px;
+}
+}
+
+@media (max-width: 1520px) {
+
+
+    main.bpm-main .prediction .technology-bar {
+        display: none;
+    }
+
+    main.bpm-main .prediction .contents > div div.about {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 1200px) {
+    main.home .what-we-offer .values div p
+{
+height:  125px;
+}
+main.home .what-we-offer .values div h3
+{
+        font-size: 20px;
+}
+
+
+     header ul#nav > li#industries ul.sub-nav, header ul#nav > li#contact ul.sub-nav
+    {
+        margin-left: -21px;
+    margin-top: 10px;
+    }
+    .transform .transform-values h2
+    {
+        font-size: 34px;
+    }
+    .i_text
+    {
+        height: auto;
+    }
+    .ui-tabs-panel {
+    width: 90%;
+}
+    .award1 h2
+    {
+        margin-top: 0px!important;
+    }
+    .award1 .col-sm-4{padding: 0px}
+    .award1 h2{font-size: 20px!important; margin-bottom: 10px!important;}
+    .award1 p{ font-size: 16px!important; }
+    .award_cred_single p{font-size: 20px!important}
+    .boost .case_study_listing_single_image
+    {
+    height:auto;
+    }
+main.bfsi-main .service-offering .path > div p, main.bfsi-main .case-studies .path > div.cs_link p, main.bfsi-main .case-studies .path > div.cs_link h4
+{
+	height: auto;
+}
+.case_study_listing_single_image
+{
+	height: 136px;
+}
+    main.bpm-main .expertise .expertises > div, main.iot-main .expertise .expertises > div
+    {
+        width: 22.7%;
+    margin-right: 3%;
+    }
+ main.digital-main .how-we-do-it button
+ {
+    right: 6%;
+ }
+main.home .what-we-offer,
+main.home .blog, main .clients, main.home .expertise .contents,.transform .transform-values, .leverage, main.digital-main .digital-engagement, main.digital-main .how-we-do-it, main.digital-main .what-we-do, main.bpm-main .expertise .expertises, main.iot-main .expertise .expertises, main.iot-main .how-we-do-it,main.iot-main .action-analytics , main.iot-main .bbtt, main.contact-main .email-find,.transform-values, main.about-main .page-desc, .privacy_policy, .footer-inner, main.bfsi-main .service-offering, main.bfsi-main .case-studies, .listing, .industry_listing, .about_award, .award_cred, .km-main .solution, .knowmax_experience, .knowmax_video_tab, .become_partner, .partner_industries, main .achievements .achieved, main.blog-main .blogs, .gallery_header, .ksoft_about, .accelerate_cta, .company_awards
+{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+header img
+{
+    margin-left: 15px;
+}
+header ul#nav
+{
+    margin-right: 15px;
+}
+
+
+    /**************************
+        BFSI page
+    *************************/
+    main.bfsi-main .expertise .expertises {
+        justify-content: center;
+    }
+
+    main.bfsi-main .expertise .expertises > div {
+        margin: 20px;
+    }
+
+
+    /***************************
+        E-com page
+    *************************/
+    main.ecom-main .expertise .expertises {
+        justify-content: center;
+    }
+
+    main.ecom-main .expertise .expertises > div {
+        margin: 20px;
+    }
+
+    /*****************
+        IOT page
+    ******************/
+    main.iot-main .expertise .expertises {
+        justify-content: center;
+    }
+
+   /* main.iot-main .expertise .expertises > div {
+        margin: 20px;
+    }*/
+
+    /********************
+        QSR page
+    ********************/
+    main.qsr-main .expertise .expertises {
+        justify-content: center;
+    }
+
+    main.qsr-main .expertise .expertises > div {
+        margin: 20px;
+    }
+
+    /******************
+        retail page
+    ********************/
+    main.retail-main .expertise .expertises {
+        justify-content: center;
+    }
+
+    main.retail-main .expertise .expertises > div {
+        margin: 20px;
+    }
+
+    /********************
+        telcom page
+    ********************/
+    main.telcom-main .expertise .expertises {
+        justify-content: center;
+    }
+
+    main.telcom-main .expertise .expertises > div {
+        margin: 20px;
+    }
+
+    /*****************
+        KM page
+    ******************/
+    main.km-main .solution .solutions {
+        justify-content: center;
+    }
+
+  
+}
+
+@media (max-width: 1200px) {
+    .career_new_text, .career_life, .career_benefits, .career_meet_the_team, .career_job
+{
+    padding:0px 15px;
+}
+main.home .banner .salute
+{
+        width: 53%;
+}
+  main.home .banner .blue-bg
+  {
+    width: 100%;
+  }
+
+
+    main.home .banner .salute .acc-value {
+       /* transform: translateY(0px);*/
+        width: 88%;
+      margin-left: 10px;
+       /*   margin: 0 auto;*/
+    }
+
+    main.home .banner .salute .acc-value h2 {
+        text-align: center;
+    }
+
+    main.home .banner .salute .acc-value p {
+        text-align: center;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    main.home .banner .slider > div h2 {
+        padding-top: 100px;
+        font-size: 28px;
+        width: 43%;
+            margin-left: 55%;
+    }
+
+
+    main.home .banner .slider > div p {
+        margin: 0 auto;
+        letter-spacing: 0.8px;
+        margin-top: 20px;
+    }
+
+    main.home .banner .slider > div .buttons {
+        margin: 0;
+        max-width: 100%;
+        margin-top: 20px;
+        margin-left: 55%;
+        width: 43%;
+    }
+
+    main.home .what-we-offer .values,
+    main.home .blog .values,
+    main.home .expertise .values {
+        justify-content: center;
+    }
+/*
+    main.home .what-we-offer .values > div,
+    main.home .expertise .values > div,
+    main.home .blog .values > div {
+        margin: 20px;
+    }
+*/
+
+    .opportunities {
+        background-position: right;
+        background-repeat: no-repeat;
+        height: auto;
+        position: relative;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .opportunities img {
+        display: none;
+    }
+
+    .opportunities .careers {
+        position: static;
+        width: 90%;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.9);
+        padding-top: 10px;
+        padding-bottom: 40px;
+        padding-left: 20px;
+    }
+
+    /****************
+        BFSI page
+    *******************/
+    main.bfsi-main .service-offering .path,
+    main.bfsi-main .case-studies .path {
+        justify-content: center;
+    }
+
+   
+
+    /********************
+        E-com page
+    *******************/
+    main.ecom-main .service-offering .path,
+    main.ecom-main .case-studies .path {
+        justify-content: center;
+    }
+
+    main.ecom-main .service-offering .path > div,
+    main.ecom-main .case-studies .path > div {
+        margin: 20px;
+    }
+
+    /********************
+        IOT page
+    *******************/
+    main.iot-main .how-we-do-it .path,
+    main.iot-main .action-analytics .path {
+        justify-content: center;
+    }
+
+
+
+    /*************************
+        QSR page
+    ************************/
+    main.qsr-main .service-offering .path,
+    main.qsr-main .case-studies .path {
+        justify-content: center;
+    }
+
+    main.qsr-main .service-offering .path > div,
+    main.qsr-main .case-studies .path > div {
+        margin: 20px;
+    }
+
+    /*******************
+        retail page
+    ***************/
+    main.retail-main .service-offering .path,
+    main.retail-main .case-studies .path {
+        justify-content: center;
+    }
+
+    main.retail-main .service-offering .path > div,
+    main.retail-main .case-studies .path > div {
+        margin: 20px;
+    }
+
+    /********************
+        telcom page
+    ********************/
+    main.telcom-main .service-offering .path,
+    main.telcom-main .case-studies .path {
+        justify-content: center;
+    }
+
+    main.telcom-main .service-offering .path > div,
+    main.telcom-main .case-studies .path > div {
+        margin: 20px;
+    }
+}
+
+@media (max-width: 991px) {
+    main.home .blog .values div h4
+    {
+        padding: 0 10px;
+        line-height: 22px;
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+    #myModalcs .close
+    {
+    border: 1px solid #ffffff6b;
+        margin-top: -8px;
+    }
+.accelerate_cta_left, .accelerate_cta_right
+{
+    width: 100%!important;
+    text-align: center;
+}
+.accelerate_cta_left {
+    align-self: flex-end;
+}
+.accelerate_cta_left h2 {
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+.accelerate_cta_right {
+    align-self: start;
+}
+    .company_awards_single
+    {
+      width: 164px;
+      padding: 15px 10px;
+      margin-right: 3%;
+    }
+footer > div >div, .company
+{
+    width: 45.3%;
+    margin-right: 3%;
+}
+footer .resources,.company_detail {
+      width: 45.3%;
+      margin-right: 0px;
+}
+	.privacy_text {
+    width: 60%;
+    float: left;
+}
+.privacy_text_right {
+    width: 40%;
+    float: left;
+}
+    main.home .what-we-offer .values div
+    {
+        width: 48%;
+        margin-bottom: 30px;
+    }
+     main.home .what-we-offer .values div:nth-child(even)
+    {
+        margin-right: 0px;
+    }
+    main.home .what-we-offer .values div p {
+    height: auto;
+}
+    main.bfsi-main .service-offering .path > div h4, main.bfsi-main .case-studies .path > div.cs_link h4
+    {
+        font-size: 17px;
+            padding: 0 10px;
+                line-height: 23px;
+    }
+    main.bfsi-main .service-offering .path > div p, main.bfsi-main .case-studies .path > div.cs_link p
+    {
+            padding: 0 10px;
+    }
+    main.blog-main .blogs .path > div.col-md-8
+    {
+        width: 50%;
+    }
+    main.blog-main .blogs .path > div.col-md-4
+    {
+        width: 44%;
+        padding-right: 0px
+    }
+    main.blog-main .blogs .path > div.col-md-4 #searchform #searchsubmit
+    {
+        margin-left: 8px;
+    }
+   main.blog-main .blogs .path > div
+   {
+    width: 48%;
+   }
+   main.blog-main .blogs .path .full-blog-block:nth-child(even) {
+    margin-right: 0px;
+}
+    main.home .blog .values div h4
+    {
+            height: auto;
+    }
+    .become_partner_banner_single
+    {
+        width: 170px;
+    }
+    .knowmax_experience_single h2
+    {
+            font-size: 18px;
+    }
+    .knowmax_experience p
+    {
+        font-size: 16px;
+    }
+    main.km-main .solution .solutions > div
+    {
+        width: 32%;
+        margin-bottom: 30px;
+    }
+     main.km-main .solution .solutions > div:nth-child(3)
+     {
+        margin-right: 0px;
+     }
+    .award_cred_single p{font-size: 16px!important}
+    #myModalbrochure .col-md-6 {
+    margin-bottom: 10px;
+    padding-right: 0px;
+}
+.award_cred_single h3{font-size: 30px!important}
+.award1 .col-sm-4{align-self: center;}
+#myModalbrochure .col-md-12 {
+    margin-bottom: 0px;
+}
+.list_full .list_text
+{
+padding-left: 30px; 
+}
+.list_full:nth-child(2n) .list_text
+{
+ padding-right: 30px;
+}
+
+
+   
+#myModalcs .modal-dialog {
+    width: auto;
+}
+	.how-we-do-it p
+	{
+		width: 100%!important;
+		padding-right: 0%!important;
+
+	}
+	.case_study_listing_single_image {
+    height: 104px;
+}
+	#customForm input
+	{
+		width: auto!important;
+	}
+     main.contact-main .email-find .email {
+        padding-right: 0;
+        padding-left: 0px;
+    }
+    footer > div>div.subscribe button
+    {
+    	width: auto!important;
+    }
+    .contact_form .find
+    {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    main.contact-main .email-find
+    {
+        display: block;
+    }
+    main.digital-main .what-we-do .contents h2
+    {
+        margin-top: 0px;
+        margin-bottom: 10px;
+    }
+    main.digital-main .what-we-do .contents h3
+    {
+        line-height: 28px;
+        margin-bottom: 10px;
+    }
+    main.home .banner .slider > div h2 {
+    margin: 0 auto!important;
+    padding-top: 100px;
+    line-height: 40px;
+}
+main.home .banner .slider > div .buttons {
+    margin: 0;
+    max-width: 100%;
+    margin-top: 20px;
+    width: 100%
+}
+    main.home .banner .salute .acc-value
+    {
+     transform: translateY(0px); 
+     width: 70%;
+     margin:0px auto;
+ }
+main.home .banner .salute .acc-value p
+{
+    margin-bottom: 20px;
+}
+main.bpm-main .expertise .expertises > div, main.iot-main .expertise .expertises > div
+{
+    width: 32.6%;
+    margin-top: 30px;
+}
+main.bpm-main .expertise .expertises>div:nth-child(odd), main.iot-main .expertise .expertises>div:nth-child(odd)
+{
+margin-right: 0px;
+}
+
+      main.digital-main .what-we-do .contents div:first-child img {
+    width: 300px;
+}
+main.digital-main .what-we-do .contents h3
+{
+    font-size: 24px;
+    margin-top: 0px;
+}
+main.digital-main .enablers > figure
+{
+    width: 32%;
+}
+main.digital-main .enablers > figure:nth-child(3n)
+{
+    margin-right: 0px;
+}
+main.digital-main .what-we-do .contents p
+{
+margin-top: 10px;
+}
+    main.digital-main .digital-banner p
+    {
+            width: 70%;
+    }
+      .transform {
+        background: rgb(46, 180, 213);
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .transform .transform-values h2 {
+        float: none;
+        text-align: center;
+        width: 100%;
+        margin: 0;
+    }
+
+    .transform .transform-values a {
+        float: none!important;
+        display: block!important;
+        
+        margin-top: 0!important;
+        margin: 0 auto!important;
+        margin-top: 20px!important;
+        transform: none!important;
+        width: 220px!important;
+        padding: 18px!important;
+    }
+    
+    .transform .transform-values img {
+        float: none;
+        display: none;
+    }
+
+    header img
+    {
+    width: 150px;
+    padding-top: 10px;
+    }
+    header ul#nav > li
+    {
+        font-size: 12px;
+    margin-left: 13px;
+    }
+     main.home .banner .salute img {
+        display: none;
+    }
+      main.home .banner .salute {
+        position: static;
+        width: 100%;
+        padding: 0;
+        margin: 0 auto;
+        height: auto;
+        padding-top: 15px;
+        padding-bottom: 30px;
+        background: rgb(26, 180, 216);
+    }
+
+    main.home .expertise .values div.boost h4 {
+        font-size: 20px;
+        margin: 0;
+        margin-top: 10px;
+        font-weight: 600;
+    }
+
+    main.home .expertise .values div.boost a {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    /*********************
+        BFSI page
+    ********************/
+
+    main.bfsi-main .expertise h2 {
+        text-align: center;
+    }
+
+    main.bfsi-main .service-offering .path h2,
+    main.bfsi-main .case-studies .path h2 {
+        text-align: center;
+    }
+
+
+
+
+    /********************
+        e-com page
+    **********************/
+
+    main.ecom-main .expertise h2 {
+        text-align: center;
+    }
+
+    main.ecom-main .service-offering .path h2,
+    main.ecom-main .case-studies .path h2 {
+        text-align: center;
+    }
+
+    main.ecom-main .service-offering .path > div,
+    main.ecom-main .case-studies .path > div {
+        width: 100%;
+    }
+
+    /*************************
+        iot page
+    ***********************/
+    main.iot-main .expertise h2 {
+        text-align: center;
+    }
+
+    main.iot-main .how-we-do-it .path h2,
+    main.iot-main .action-analytics .path h2 {
+        text-align: center;
+    }
+
+
+
+    /*********************
+        QSR page
+    *********************/
+    main.qsr-main .expertise h2 {
+        text-align: center;
+    }
+
+    main.qsr-main .service-offering .path h2,
+    main.qsr-main .case-studies .path h2 {
+        text-align: center;
+    }
+
+    main.qsr-main .service-offering .path > div,
+    main.qsr-main .case-studies .path > div {
+        width: 100%;
+    }
+
+    /**************************
+        Retail page
+    **********************/
+    main.retail-main .expertise h2 {
+        text-align: center;
+    }
+
+    main.retail-main .service-offering .path h2,
+    main.retail-main .case-studies .path h2 {
+        text-align: center;
+    }
+
+    main.retail-main .service-offering .path > div,
+    main.retail-main .case-studies .path > div {
+        width: 100%;
+    }
+
+    /********************
+        telcom page
+    ********************/
+    main.telcom-main .expertise h2 {
+        text-align: center;
+    }
+
+    main.telcom-main .service-offering .path h2,
+    main.telcom-main .case-studies .path h2 {
+        text-align: center;
+    }
+
+    main.telcom-main .service-offering .path > div,
+    main.telcom-main .case-studies .path > div {
+        width: 100%;
+    }
+
+
+    /************************
+        digital page
+    *********************/
+
+
+
+    /*****************************
+        blog page
+    *******************/
+    .blog-main .blog-banner {
+        padding: 60px 0;
+    }
+
+    .blog-main .blog-banner img {
+        display: none;
+    }
+
+    .blog-main .blog-banner h1 {
+        padding: 20px;
+        background: rgba(46, 180, 213, 0.6);
+        margin: 0 auto;
+    }
+
+
+
+    /*********************
+        about page
+    ******************/
+   
+    main.about-main .page-desc > div {
+        flex-wrap: wrap;
+    }
+
+    main.about-main .page-desc h2 {
+        font-size: 32px;
+    }
+
+    main.about-main .page-desc div img {
+        width: auto;
+    }
+
+    main.about-main .page-desc div p {
+        padding-left: 0;
+        padding-top: 20px;
+        width: 100%;
+    }
+
+    /****************
+        KM page
+    ****************/
+    main.km-main .solution h2 {
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+    main.blog-main .blogs .path > div.col-md-4 #searchform #searchsubmit
+    {
+            margin-left: 5px;
+                padding: 8px 24px;
+                font-size: 14px;
+
+    }
+.contact_form input[type=submit]
+
+{
+    margin-left: 0px
+}
+    .contact_form span.wpcf7-list-item
+    {
+        width: 100%;
+    }
+    .contact_form .col-md-4,.contact_form .col-md-6, .contact_form .col-md-8
+    {
+        padding: 0px;
+    }
+    footer > div >div:last-child
+    {
+        border-bottom: 0px;
+    }
+    footer h4
+    {
+        margin-top: 30px;
+    }
+ .company_awards_single
+    {
+      margin-bottom: 30px;
+      margin: 3% 7%!important;
+      width: 169px;
+    }
+    .accelerate_cta_left
+    {
+      align-self: flex-end;
+    }
+    .accelerate_cta_right
+    {
+      align-self: start;
+    }
+    .our-offerings hr
+    {
+        border-top: solid 1px rgb(26, 180, 216);
+        width: 100%;
+    }
+footer .resources, .company_detail, .company
+{
+    width: 100%;
+}
+   /* .gallery a {
+    width: 48%;
+}
+.gallery a:nth-child(2n) {
+    margin-right: 0%;
+}*/
+
+main.about-main .page-desc div img {
+    width: 100%;
+}
+.btn-got, .btn-privacy {
+    margin-top: 10px;
+}
+
+.privacy_text_right {
+    width: 100%;
+}
+.privacy_text {
+    width: 100%;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+    footer
+    {
+        padding-bottom: 0px;
+    }
+    main.bfsi-main .service-offering .path > div h4 br, main.bfsi-main .case-studies .path > div.cs_link h4 br
+    {
+        display: none;
+    }
+    main.blog-main .blogs .path > div
+    {
+        width: 100%;
+        margin-right: 0px;
+        margin-bottom: 3%;
+        margin-top: 10%;
+    }
+     header ul#nav > li#industries ul.sub-nav, header ul#nav > li#contact ul.sub-nav
+    {
+        margin-left: unset;
+    margin-top: unset;
+    }
+    main .achievements .achieved > figure
+    {
+        width: 48%;
+        margin-right: 2%;
+        height: auto;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+     main .achievements .achieved > figure:nth-child(even)
+    {
+
+        margin-right: 0%;
+    }
+    #customForm input {
+    width: 100%!important;
+}
+    .partner_industries .ui-tabs .ui-tabs-panel
+{
+    height: auto;
+}
+ .partner_industries .ui-tabs .ui-tabs-panel img
+ {
+    width: 100%;
+ }
+.become_partner_banner_left
+{
+    width:100%;
+    padding-right: 0px;
+}
+.become_partner_banner_right
+{
+    width: 100%;
+    margin-top: 20px;
+}
+.become_partner_banner_single
+{
+width: 47.5%;
+margin-right: 5%;
+}
+.become_partner_banner_left h2
+{
+    margin-top: 30px;
+}
+    .partner_industries .ui-tabs .ui-tabs-nav
+    {
+        width: 100%;
+            white-space: nowrap;
+    overflow: auto;
+    }
+    .partner_industries .ui-tabs .ui-tabs-nav li
+{
+    width: auto;
+    display: inline-block;
+    float: none;
+}
+.ui-tabs-vertical .ui-tabs-panel
+{
+    width: 100%;
+}
+    .ui-tabs-panel {
+    width: 100%;
+    padding: 0px!important;
+}
+.knowmax_video_tab .ui-state-active a
+{
+    padding: 5px 5px!important;
+}
+.knowmax_video_tab #tabs li
+{
+    font-size: 14px;
+}
+    .knowmax_experience_single
+    {
+            width: 47%;
+    }
+    .knowmax_experience_single:nth-child(2)
+    {
+        margin-right: 0px;
+    }
+    .knowmax_experience .flexible
+    {
+        justify-content: left;
+    }
+    .about_text{width: 100%!important;}
+    .award1{display: block!important; margin-top: 40px!important; margin-bottom: 40px!important; padding:30px 20px!important;}
+    .award1 .col-sm-8{padding:0px!important;}
+    .award1 h2 {
+    margin-top: 20px!important;
+}
+.award_cred_single {
+    width: 48.5%!important;
+    }
+    .award_cred{ padding-top: 40px!important; padding-bottom: 40px!important }
+    .award_cred_single:nth-child(2n)
+    {margin-right: 0px!important}
+    .industry_left, .industry_right, .industry_center
+    {
+        width: 100%;
+        margin: 0px;
+    }
+    .ins1
+    {
+        margin-top: 30px;
+}
+.industry_center
+{
+    height: 200px;
+}
+.industry_left, .industry_right, .industry_center
+{
+    margin-bottom: 30px;
+}
+     main.home .what-we-offer .values div p
+    {
+    height: auto;
+}
+.list_full
+{
+    display: block;
+}
+.list_img, .list_text
+{
+    width: 100%;
+}
+
+.list_full .list_text {
+    padding-left: 0px;
+}
+.list_full:nth-child(2n) .list_text {
+    padding-right: 0px;
+}
+#myModalcs .modal-body
+{
+display:block;
+}
+main.home .what-we-offer,
+main.home .blog, main .clients, main.home .expertise .contents,.transform .transform-values, .leverage, main.digital-main .digital-engagement, main.digital-main .how-we-do-it, main.digital-main .what-we-do, main.bpm-main .expertise .expertises, main.iot-main .expertise .expertises, main.iot-main .how-we-do-it,main.iot-main .action-analytics , main.iot-main .bbtt, main.contact-main .email-find,.transform-values, main.about-main .page-desc, .privacy_policy, .footer-inner, main.bfsi-main .service-offering, main.bfsi-main .case-studies
+{
+    padding-left: 25px;
+    padding-right: 25px;
+}
+main.home .blog .values div h4
+{
+height:auto;
+}
+	main.blog-main .blogs .path > div.col-md-4 #CONTACT_EMAIL,main.blog-main .blogs .path > div.col-md-4 #FIRSTNAME
+{
+width: 100%!important;
+
+}
+		main.blog-main .blogs .path > div.col-md-8
+		{
+			width: 100%;
+		}
+		main.blog-main .blogs .path > div.col-md-4
+		{
+			width: 100%;
+			margin-left: 0px;
+            padding-left: 0px;
+		}
+	.opportunities .careers a
+	{
+		display: block;
+		margin-top: 10px;
+		width: 95%;
+	}
+	.c_ta
+	{
+		margin-left: 0px;
+	}
+	.career_job a {
+    padding: 9px 6px;
+        font-size: 11px;
+}
+.career_job .modal-body .col-md-4 {
+    padding: 26px 0px;
+}
+.why-should
+{
+	font-size: 13px;
+}
+	.case_study_listing_single_image
+	{
+		height: auto;
+	}
+	  main.bfsi-main .service-offering .path > div,
+    main.bfsi-main .case-studies .path > div.cs_link {
+        width: 100%!important;
+        margin-right: 0%!important;
+        margin-bottom: 40px;
+    }
+    main.home .what-we-offer .values div, main.home .blog .values div
+    {
+        margin-bottom: 30px;
+    }
+    main.home .what-we-offer
+    {
+        padding-bottom: 0px;
+    }
+    .boost .case_study_listing_single_image
+    {
+        height: auto;
+    }
+    .leverage_left h1
+    {
+        margin-top: 0px;
+    }
+    main.home .banner .salute .acc-value
+    {
+        width: 90%;
+    }
+    main.home .slider .iot-solutions
+    {
+        height: 350px;
+    }
+      main.iot-main .how-we-do-it .path > div,    main.iot-main .action-analytics .path > div {
+        width: 100%;
+    }
+  main.bpm-main .expertise .expertises > div, main.iot-main .expertise .expertises > div
+{
+    margin-top: 30px;
+  	width: 50%;
+	margin:5% 20%!important; 
+}
+main.bpm-main .expertise .expertises > div:last-child, main.iot-main .expertise .expertises > div:last-child
+{
+	margin:5% 20%; 
+}
+  main.digital-main .enablers > figure
+  {
+    margin: 0px;
+    margin-right: 4%;
+    width: 44%;
+    margin-top: 30px;
+  }
+   main.digital-main .enablers > figure img
+   {
+    width: 90px;
+   }
+    main.digital-main .enablers > figure:nth-child(3n)
+   {
+     margin-right: 4%;
+   }
+
+   main.digital-main .enablers > figure:nth-child(2n)
+   {
+    margin-right: 0px;
+   }
+     main.digital-main .what-we-do .contents {
+        flex-direction: column;
+    }
+
+    main.digital-main .what-we-do .contents div:first-child img {
+        width: 100%;
+    }
+
+    main.digital-main .what-we-do .contents div:nth-child(2) {
+        padding-left: 0;
+    }
+
+    main.digital-main .what-we-do .contents div:nth-child(2) h2 {
+        margin-top: 20px;
+    }
+
+    main.home .banner .slider > div .buttons, main.home .banner .slider > div h2
+    {
+            width: 100%;
+            margin-left: 0px;
+    }
+    main.home .banner .salute .acc-value
+    {
+        transform: translateY(0px);
+    }
+      main.home .expertise .contents .values .boost,
+    main.home .expertise .contents .values .player,
+    main.home .expertise .contents .values .warehouse {
+        grid-column: span 3;
+    }
+
+       header .fa-bars {
+        display: block;
+        margin-right: 60px;
+    }
+
+    header ul#nav {
+        display: none;
+        position: absolute;
+        z-index: 399;
+        width: 100%;
+        transition: all 0.5s;
+    }
+
+    header ul#nav > li {
+        display: block;
+        margin-left: 0;
+        background: #fff;
+        z-index: 499;
+    }
+
+    header ul#nav > li a {
+        padding: 10px 23px;
+        text-align: left;
+        z-index: 599;
+        border-bottom: 1px solid #eee;
+    }
+
+    header ul#nav > li a:hover {
+        color: rgb(26, 180, 216);
+    }
+
+    header ul#nav > li#industries ul.sub-nav,
+    header ul#nav > li#contact ul.sub-nav {
+        left: 3%;
+    }
+    .leverage_left, .leverage_right
+{
+    width: 100%;
+}
+    #how_we_do_img_mob
+{
+    display: block;
+}
+   #how_we_do_img, #how_we_do_show
+{
+    display: none;
+}
+    .career_benefits_single
+    {
+        width: 47%;
+        margin-right: 5%;
+    }
+    .career_benefits_single:nth-child(2n)
+    {
+        margin-right: 0%;
+    }
+    .career_job_single, .career_job_single:nth-child(3n)
+    {
+        width: 47%;
+        margin-right: 5%;
+    }
+    .career_job_single:nth-child(2n)
+    {
+        margin-right: 0%;
+    }
+    .career_job_single h2
+    {
+        font-size: 16px;
+    }
+    .career_job_single h3
+    {
+        font-size: 14px;
+    }
+.case-banner img {
+    display: none;
+}
+.case-banner{
+    padding: 60px 0;
+}
+   .case-banner h1 {
+    background: rgba(46, 180, 213, 0.6);
+    padding: 20px;
+
+}
+.career_new img {
+    display: none;
+}
+.career_new{
+    padding: 60px 0;
+}
+  .career_new h1 {
+    background: rgba(46, 180, 213, 0.6);
+    padding: 20px;
+
+}
+.case-study-single
+{
+    width: 90%;
+    margin-right: 0px!important
+}
+.case-study-single h3
+{
+    font-size: 16px;
+}
+    header {
+        padding: 15px 0;
+    }
+
+    header .fa-bars {
+        font-size: 20px;
+        margin-top: 10px;
+        margin-right: 20px;
+    }
+
+    header img {
+        margin-left: 20px;
+        width: 100%;
+        max-width: 140px;
+        transform: translateY(3px);
+        padding-top:0px;
+    }
+
+   /* main {
+        margin-top: 70px;
+    }
+*/
+body
+{padding-top: 64px;
+}
+    main.home .expertise .contents .values .player {
+        grid-column-start: 1;
+        grid-column-end: 4;
+    }
+
+    main.home .what-we-offer .values div,
+    main.home .blog .values div {
+        width: 100%;
+    }
+
+    .transform {
+        margin-top: 20px;
+    }
+
+    .transform .transform-values a {
+       /* width: 100%;*/
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    footer > div > div {
+        width: 90%;
+        margin: 0 auto;
+        text-align: center;
+        border-bottom: solid 1px rgb(26, 180, 216);
+        padding-bottom: 20px;
+    }
+
+    footer > div:last-child {
+        border: none;
+    }
+
+    /*******************
+        BFSI page
+    *******************/
+    main.bfsi-main .bfsi-banner {
+        padding: 90px 0;
+    }
+
+    main.bfsi-main .bfsi-banner > img {
+        display: none;
+    }
+
+    main.bfsi-main .bfsi-banner p {
+        width: 90%;
+        background: rgba(46, 181, 216, 0.5);
+        padding: 10px;
+        padding-right: 0;
+    }
+
+    .bfsi-main .bfsi-banner {
+        padding: 70px 0;
+    }
+
+    .bfsi-main .bfsi-banner h1 {
+        font-size: 30px;
+        padding: 0;
+    }
+
+    /*******************
+        ecom page
+    *******************/
+    .ecom-main .ecom-banner {
+        padding: 70px 0;
+    }
+
+    .ecom-main .ecom-banner h1 {
+        font-size: 30px;
+        padding: 0;
+    }
+
+    .ecom-main .ecom-banner > img {
+        display: none;
+    }
+
+    main.ecom-main .ecom-banner p {
+        width: 90%;
+        background: rgba(46, 181, 216, 0.75);
+        padding: 10px;
+        padding-right: 0;
+    }
+
+    /*******************
+        iot page
+    *******************/
+    .iot-main .iot-banner {
+        padding: 70px 0;
+    }
+
+    .iot-main .iot-banner h1 {
+        font-size: 30px;
+        padding: 0;
+    }
+
+    .iot-main .iot-banner > img {
+        display: none;
+    }
+
+    main.iot-main .iot-banner p {
+        width: 90%;
+        background: rgba(46, 181, 216, 0.75);
+        padding: 10px;
+        padding-right: 0;
+    }
+
+    /*******************
+        qsr page
+    *******************/
+    .qsr-main .qsr-banner {
+        padding: 70px 0;
+    }
+
+    .qsr-main .qsr-banner h1 {
+        font-size: 30px;
+        padding: 0;
+    }
+
+    .qsr-main .qsr-banner > img {
+        display: none;
+    }
+
+    main.qsr-main .qsr-banner p {
+        width: 90%;
+        background: rgba(46, 181, 216, 0.75);
+        padding: 10px;
+        padding-right: 0;
+    }
+
+    /*******************
+        retail page
+    *******************/
+    .retail-main .retail-banner {
+        padding: 70px 0;
+    }
+
+    .retail-main .retail-banner h1 {
+        font-size: 30px;
+        padding: 0;
+    }
+
+    .retail-main .retail-banner > img {
+        display: none;
+    }
+
+    main.retail-main .retail-banner p {
+        width: 90%;
+        background: rgba(46, 181, 216, 0.75);
+        padding: 10px;
+        padding-right: 0;
+    }
+
+    /*******************
+        telcom page
+    *******************/
+    .telcom-main .telcom-banner {
+        padding: 70px 0;
+    }
+
+    .telcom-main .telcom-banner h1 {
+        font-size: 30px;
+        padding: 0;
+    }
+
+    .telcom-main .telcom-banner > img {
+        display: none;
+    }
+
+    main.telcom-main .telcom-banner p {
+        width: 90%;
+        background: rgba(46, 181, 216, 0.75);
+        padding: 10px;
+        padding-right: 0;
+    }
+
+    /**********************
+        bpm page
+    ***********************/
+    main.bpm-main .bpm-banner {
+        padding: 90px 0;
+    }
+
+    main.bpm-main .bpm-banner > img {
+        display: none;
+    }
+
+    main.bpm-main .bpm-banner p {
+        width: 90%;
+        background: rgba(46, 181, 216, 0.75);
+        padding: 10px;
+        padding-right: 0;
+    }
+
+    main.bpm-main .prediction .contents > div {
+        width: 90%;
+        margin-bottom: 40px;
+    }
+
+    main.bpm-main .prediction .optimization {
+        top: 100px;
+    }
+
+    main.bpm-main .prediction .bpm-slider {
+        display: none !important;
+    }
+
+    main.bpm-main .prediction .bpm-mobile-process {
+        display: block;
+    }
+
+    main.bpm-main .prediction .bpm-mobile-process img {
+        display: block;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    /******************************
+        digital page
+    *****************************/
+    main.digital-main .digital-banner {
+        padding: 90px 0;
+    }
+
+    main.digital-main .digital-banner > img {
+        display: none;
+    }
+
+    main.digital-main .digital-banner p {
+        width: 90%;
+        background: rgba(46, 181, 216, 0.5);
+        padding: 10px;
+        padding-right: 0;
+    }
+
+    main.digital-main .how-we-do-it p {
+        padding-right: 0;
+    }
+
+    main.digital-main .how-we-do-it button {
+        position: static;
+        display: block;
+        width: 100%;
+        height: auto;
+        padding: 2.5px 0;
+        text-align: center;
+        font-size: 22px;
+     }
+    /*************************
+        KM pge
+    **********************/
+    .head-banner {
+        padding: 70px 0;
+    }
+
+    .head-banner h1 {
+        font-size: 30px;
+        padding: 0;
+    }
+
+    .head-banner > img {
+        display: none;
+    }
+
+    .header-mob {
+        background: rgba(46, 181, 216, 0.75);
+        width: 90%;
+        margin:auto;
+        padding: 30px 0px
+
+    }
+    .head-banner p
+    {
+        width: auto;
+        padding-right: 0;
+        padding-bottom: 0px;
+        margin-right: 5%;
+      
+    }
+
+    /****************************
+        about page
+    **********************/
+    main.about-main .banner {
+        padding: 60px 0;
+    }
+    main.about-main .banner img {
+        display: none;
+    }
+
+    main.about-main .banner h1 {
+        background: rgba(46, 180, 213, 0.6);
+        padding: 20px;
+    }
+
+    main.about-main .journey {
+        padding-bottom: 26px;
+    }
+
+    main.about-main .journey .contents {
+        padding-bottom: 100px;
+    }
+
+    main.about-main .journey .contents h2 {
+        font-size: 36px;
+    }
+
+    main.about-main .journey .years .year {
+        height: auto;
+        margin-right: 0;
+        margin: 10px;
+    }
+
+    main.about-main .journey .years .even {
+        transform: none;
+        margin-bottom: 0;
+    }
+
+    main.about-main .journey .years button.slick-prev {
+        top: 380px;
+        left: 0;
+    }
+
+    main.about-main .journey .years button.slick-next {
+        top: 380px;
+    }
+
+    /***************************
+        contact page
+    ***********************/
+    main.contact-main .banner {
+        padding: 140px 0;
+    }
+
+    main.contact-main .banner > img {
+        display: none;
+    }
+
+    main.contact-main .banner h1 {
+        background: rgba(46, 181, 216, 0.75);
+        padding: 80px 0;
+        padding-left: 40px;
+        box-sizing: border-box;
+    }
+
+   
+
+    main.contact-main .map {
+        transform: translateY(27px);
+    }
+    main.km-main .solution .solutions > div
+    {
+    width: 48%;
+    margin-right: 3%;
+    }
+     main.km-main .solution .solutions > div:nth-child(2n)
+    {
+    margin-right: 0%;
+    }
+    main.km-main .solution .solutions > div:nth-child(3n)
+    {
+    margin-right: 3%;
+    }
+}
+
+@media (max-width: 500px) {
+    .company_awards_single
+    {
+      margin: 0px!important;
+      margin-bottom: 30px!important;
+      margin-right: 3%!important;
+      width: 45%;
+      height: 157px;
+      align-self: center;
+    }
+    .company_awards_single:nth-child(2n)
+    {
+       margin-right: 0%!important;
+    }
+
+
+  #myModalbpm .modal-body
+    {
+        width: 95%;
+        padding: 34px 10px;
+    }
+        #myModalbpm .modal-content
+     {
+    background-size: 100% 100%;
+    }
+    .become_partner_banner_right .flexible
+    {
+        justify-content: center;
+    }
+    .become_partner_banner_single
+    {
+        width: 250px;
+        margin-right: 0px!important;
+    }
+     .knowmax_experience_single
+    {
+            width: 300px;
+            margin-right: 0px!important;
+    }
+       main.km-main .solution .solutions > div
+    {
+    width: 300px;
+    margin-right: 0%!important;
+    }
+   
+	  main.bpm-main .expertise .expertises > div, main.iot-main .expertise .expertises > div
+{
+
+  	width: 90%;
+	margin:0%!important;
+	margin-bottom:30px!important;
+}
+main.bpm-main .expertise .expertises > div:last-child, main.iot-main .expertise .expertises > div:last-child
+{
+	margin:0%; 
+}
+	/*************************
+		about page
+	********************/
+ 
+    main.about-main .journey {
+        padding-bottom: 26px;
+    }
+
+    main.about-main .journey .contents {
+        padding-bottom: 100px;
+    }
+
+    main.about-main .journey .contents h2 {
+        font-size: 36px;
+    }
+
+    main.about-main .journey .years .year {
+        height: auto;
+        margin-right: 0;
+        margin: 10px;
+    }
+
+    main.about-main .journey .years .even {
+        transform: none;
+        margin-bottom: 0;
+    }
+
+    main.about-main .journey .years button.slick-prev {
+        top: 460px;
+        left: 0;
+    }
+
+    main.about-main .journey .years button.slick-next {
+        top: 460px;
+        left: 10%;
+    }
+
+
+    /**********************
+        contact page
+    ********************/
+    main.contact-main .banner {
+        padding: 50px 0;
+    }
+
+    main.contact-main .email-find .email form {
+        display: block;
+    }
+
+    main.contact-main .email-find .email form > input[type="text"],
+    main.contact-main .email-find .email form > input[type="email"],
+    main.contact-main .email-find .email form > textarea {
+        width: 90%;
+        padding: 14px;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 370px) {
+    #myModalcontact .modal-content
+    {
+        width: auto;
+    }
+    main.home .banner .slider > div h2 {
+        font-size: 26px;
+    }
+
+    main.home .banner .slider > div p {
+        margin-top: 10px;
+    }
+
+    main.home .banner .slider > div .buttons {
+        margin-top: 10px;
+    }
+
+    main.home .banner .slider > div .buttons {
+        font-size: 12px;
+        padding: 10px 0;
+    }
+
+    footer > div.subscribe input,
+    footer > div.subscribe button {
+        width: 100%;
+        max-width: 230px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    footer > div.subscribe input {
+        margin-bottom: 10px;
+    }
+
+    /***********************
+        about page
+    ******************/
+    main.about-main .journey .years button.slick-prev {
+        top: 480px;
+        left: 0;
+    }
+
+    main.about-main .journey .years button.slick-next {
+        top: 480px;
+        left: 15%;
+    }
+}

@@ -1,0 +1,138 @@
+/*jQuery('.menu-btn').on('click', function() {
+
+		var elem = $(this),
+		    item = $('.menu__item'),
+		    active = 'is-active',
+		    play = 'menu__item--play';
+
+		if (  elem.hasClass(active) ) {
+			elem.removeClass(active);
+			$(item.get().reverse()).each(function(i) {
+				var row = $(this);
+					setTimeout(function() {
+						row.removeClass(play);
+				}, 50*i);
+			});
+		}
+
+		else {
+			elem.addClass(active);
+			item.each(function(i) {
+				var row = $(this);
+					setTimeout(function() {
+						row.addClass(play);
+				}, 50*i);
+			});
+		}
+
+	});*/
+
+    var options= {
+     "particles": {
+         "number": {
+             "value":129,
+             "density": {
+                 "enable": true, "value_area": 552.4033491425909
+             }
+         }
+         ,
+         "color": {
+             "value": "#ffffff"
+         }
+         ,
+         "shape": {
+             "type":"edge",
+             "stroke": {
+                 "width": 0, "color": "#000000"
+             }
+             ,
+             "polygon": {
+                 "nb_sides": 3
+             }
+             ,
+            /* "image": {
+                 "src": "img/github.svg", "width": 70, "height": 100
+             }*/
+         }
+         ,
+         "opacity": {
+             "value":1,
+             "random":true,
+             "anim": {
+                 "enable": false, "speed": 1, "opacity_min": 0.1, "sync": false
+             }
+         }
+         ,
+         "size": {
+             "value":4,
+             "random":true,
+             "anim": {
+                 "enable": false, "speed": 45, "size_min": 0.1, "sync": false
+             }
+         }
+         ,
+         "line_linked": {
+             "enable": false, "distance": 300, "color": "#ffffff", "opacity": 0.3, "width": 1
+         }
+         ,
+         "move": {
+             "enable":true,
+             "speed":1.5782952832645452,
+             "direction":"none",
+             "random":true,
+             "straight":false,
+             "out_mode":"out",
+             "bounce":false,
+             "attract": {
+                 "enable": false, "rotateX": 600, "rotateY": 1200
+             }
+         }
+     }
+     ,
+     "interactivity": {
+         "detect_on":"canvas",
+         "events": {
+             "onhover": {
+                 "enable": false, "mode": "repulse"
+             }
+             ,
+             "onclick": {
+                 "enable": true, "mode": "repulse"
+             }
+             ,
+             "resize":true
+         }
+         ,
+         "modes": {
+             "grab": {
+                 "distance":400,
+                 "line_linked": {
+                     "opacity": 1
+                 }
+             }
+             ,
+             "bubble": {
+                 "distance": 400, "size": 40, "duration": 2, "opacity": 8, "speed": 3
+             }
+             ,
+             "repulse": {
+                 "distance": 200, "duration": 0.4
+             }
+             ,
+             "push": {
+                 "particles_nb": 4
+             }
+             ,
+             "remove": {
+                 "particles_nb": 2
+             }
+         }
+     }
+     ,
+     "retina_detect":false
+ }
+ 
+ ;
+
+ particlesJS("particle2", options);
+/* particlesJS("particle3", options);*/

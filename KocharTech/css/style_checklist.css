@@ -1,0 +1,105 @@
+.telecom_banner_right .col-md-12
+{
+    margin-bottom:10px
+}
+.telecom_banner_left
+{
+    transform:unset;
+}
+.telecom_banner_left p
+{
+    width:100%;
+    font-size:18px!important;
+    line-height:24px;
+    font-weight: 300;
+}
+.telecom_banner_left ul{
+padding-left: 17px;
+font-size:16px!important;
+line-height: 26px;
+font-weight: 300;
+text-align:left;
+}
+.telecom_banner
+{
+    padding-bottom:50px
+}
+.navbar-fixed {
+    display: block!important;
+}
+.telecom_banner_left h1
+{
+    font-size:32px;
+    line-height: 42px;
+}
+body {
+    padding-top: 107px;
+}
+.telecom_banner_single
+{
+    width:48%;
+    margin-right:3%;
+    text-align:center;
+    margin-bottom:20px;
+    display:flex;
+    align-items:center;
+}
+.telecom_banner_single:nth-child(2n)
+{
+    margin-right:0px
+}
+.telecom_banner_single img
+{
+    padding-right:15px;
+}
+.telecom_banner .flexible
+{
+    margin-top:30px;
+    justify-content:left;
+}
+.telecom_banner_single h3
+{
+    font-size:16px;
+    margin:0;
+    text-align:left;
+}
+.telecom_banner_single p
+{
+    font-size:14px!important
+}
+@media screen and (max-width:991px){
+.telecom_banner
+    {
+        display: block;
+    }
+    .telecom_banner_left
+    {
+        width: 100%;
+        text-align: center;
+    }
+    .telecom_banner_right
+    {
+        width: 100%;
+    }
+}
+@media screen and (max-width:767px)
+{
+    body {
+    padding-top: 97px!important;
+}
+}
+@media screen and (max-width:500px){
+.telecom_banner_single
+{
+    width:50%;
+    margin-right:0;
+margin-bottom:30px;
+flex-direction:column;
+}
+.telecom_banner_single h3
+{
+    font-size:16px;
+    margin-top:10px;
+    text-align:center;
+}
+}

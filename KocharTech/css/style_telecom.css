@@ -1,0 +1,945 @@
+.telecom_banner, .telecom_management, .product_portfolio, .gallery, header, .h_new_business, .solution_client, .h_new_clients
+{
+    padding:0px 87px;
+    max-width: 1920px;
+    margin: auto;
+}
+header
+{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+header img {
+    margin-left: 0px;
+}
+.header_left, .header_right
+{
+align-self: center;
+}
+.h_new_clients
+{
+    text-align: center;
+}
+body
+{
+    padding-top: 0px!important;
+}
+.navbar-fixed, .back_privacy
+{
+    display: none!important;
+}
+
+h2
+{
+    font-family: unset;
+    text-transform: unset;
+}
+.solution_client h2
+{
+    color: #000;
+    font-size: 36px;
+    width: 74%;
+    margin: auto;
+    margin-bottom: 57px;
+    font-weight: 700;
+}
+.fet_sec img
+{
+display: inline-block!important;
+}
+
+.telecom_banner
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.telecom_banner_left
+{
+    width: 56%;
+color: #fff;
+    transform: translateY(-50px);
+}
+
+.telecom_banner_right
+{
+    width: 430px;
+    background-color: #ffffff;
+    border-top: 10px solid #1AB4D8;
+    padding: 20px;
+        font-family: 'Oswald', sans-serif;
+}
+.telecom_banner_right input[type=text], .telecom_banner_right input[type=email], .telecom_banner_right input[type=tel]  {
+    border: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid #bbb;
+    font-size: 16px;
+}
+.telecom_banner_right select {
+    width: 100%;
+    height: 38px;
+    border: 0px;
+    border-bottom: 1px solid #bbb;
+    padding: 0px 6px;
+    font-size: 16px;
+}
+.lig
+{
+    color: #adadad;
+}
+.telecom_banner_right input::placeholder
+{
+    font-weight: 400;
+}
+.telecom_banner_right textarea::placeholder
+{
+    font-weight: 400;
+}
+.telecom_banner_right input[type=submit]
+{
+background:#1AB4D8;
+    border: 0px;
+   padding: 10px 35px;
+    color: #fff;
+    border-radius: 0px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    margin-top: 20px;
+    font-size: 18px;
+    transition-duration: .5s;
+}
+.telecom_banner_right textarea {
+    border: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid #bbb;
+    resize: none;
+    font-size: 16px;
+    height: 70px;
+}
+.telecom_banner_right h2 {
+    font-size: 30px;
+    margin-top: 0px;
+    margin-bottom: 30px;
+    color: #000;
+}
+.telecom_banner_right .col-md-12
+{
+ padding : 0px;
+ margin-bottom: 20px;
+}
+.telecom_banner_right .col-md-6
+{
+ padding : 0px;
+}
+.telecom_banner_right .col-md-12 .col-md-6
+{
+    padding-right: 10px;
+}
+.telecom_banner_right .col-md-12 .col-md-6:nth-child(2)
+{
+    padding-right: 0px;
+}
+
+
+
+
+#myModalbook input[type=text], #myModalbook input[type=email], #myModalbook input[type=tel]  {
+    border: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid #bbb;
+    font-size: 16px;
+}
+
+#myModalbook .modal-content
+{
+    float: left;
+}
+#myModalbook select {
+    width: 100%;
+    height: 38px;
+    border: 0px;
+    border-bottom: 1px solid #bbb;
+    padding: 0px 6px;
+    font-size: 16px;
+}
+#myModalbook input::placeholder
+{
+    font-weight: 400;
+}
+#myModalbook textarea::placeholder
+{
+    font-weight: 400;
+}
+#myModalbook input[type=submit]
+{
+background:#1AB4D8;
+    border: 0px;
+   padding: 10px 35px;
+    color: #fff;
+    border-radius: 0px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    margin-top: 20px;
+    font-size: 18px;
+    transition-duration: .5s;
+}
+#myModalbook textarea {
+    border: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid #bbb;
+    resize: none;
+    font-size: 16px;
+    height: 70px;
+}
+#myModalbook h2 {
+    text-transform: capitalize;
+    font-size: 26px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    color: #fff;
+     font-family: 'Oswald', sans-serif;
+}
+#myModalbook .modal-header
+{
+    padding: 27px 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 20px;
+}
+#myModalbook .modal-header .close
+{
+    color: #fff;
+    opacity: 1
+}
+#myModalbook .col-md-12
+{
+ padding : 0px;
+ margin-bottom: 20px;
+}
+#myModalbook .col-md-6
+{
+ padding : 0px;
+}
+#myModalbook .col-md-12 .col-md-6
+{
+    padding-right: 10px;
+}
+#myModalbook .col-md-12 .col-md-6:nth-child(2)
+{
+    padding-right: 0px;
+}
+
+
+.solution_client>div div
+{
+    width: 20%;
+    margin-bottom: 30px;
+}
+.fet_sec h2
+{
+  color: #000;
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 0px;
+    text-align: center;
+    
+    width: 70%;
+    margin:auto;
+    margin-bottom: 40px;
+}
+.solution_client h3
+{
+font-size: 20px;
+    font-weight: 700;
+    color: #0da2c3;
+    width: 70%;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.telecom_banner_left h1{
+      margin-top: 0px;
+    font-size: 44px;
+    line-height: 50px;
+    width: auto;
+    display: inline-block;
+}
+.telecom_banner_left p
+{
+    font-size: 30px;
+    padding-top: 20px;
+}
+.telecom_banner_left span
+{
+    font-size: 22px;
+    font-weight: 700;
+    padding-top: 20px;
+    display: inline-block;
+}
+.telecom_management
+{
+    background-color: #118EAA;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.telecom_management_left
+{
+    width: 48%;
+    font-size: 32px;
+    align-self: center;
+    color: #fff;
+    font-weight: 700;
+    padding-left: 4%;
+}
+.telecom_management_right
+{
+    width: 52%;
+}
+.telecom_management_right_single
+{
+      width: 50%;
+    border-right: 1px solid #59B0C3;
+    text-align: center;
+}
+.telecom_management_right_single:last-child
+{
+border-right:0px;
+}
+.telecom_management_right_single p{
+    font-size: 18px;
+    color: #fff;
+    font-weight: 700;
+    }
+    
+    .h_new_business_single h3
+    {
+        font-weight: 600;
+    font-size: 17px;
+    }
+    
+.prim-btn button {
+    background: -webkit-linear-gradient(-50deg, #FEC520 22%, #FF6002 42%, #FF6002 19%, #FF6002 10%, #FF6002 10%, #FF6002 9%);
+    border: 0px;
+    padding: 12px 35px;
+    color: #fff;
+    border-radius: 28px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    margin-top: 20px;
+    font-size: 18px;
+    transition-duration: .5s;
+    }
+    .h_new_business{
+    margin-top:30px;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 20px;
+    }
+    .h_new_business_single:last-child
+    {
+        margin-right: 0px
+    }
+    .h_new_business hr
+    {
+        width: 85%;
+        border-bottom: 1px solid #eee;
+        margin-top: 40px;
+        margin-bottom: 0px;
+    }
+    .business-review
+    {
+    background-color: #E9F3F5;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+    margin-top:30px
+    }
+    .business-review-inner
+    {
+    width: 700px;
+    font-size: 24px;
+    margin: auto;
+    color: #0F8FA8;
+    }
+        .business-review-inner hr
+        {
+    border-color: #dedede;
+    width: 90%;
+    }
+    .business-review-inner img
+    {
+        margin-top: -80px;
+    background: #e9f3f5;
+    transform: rotate(180deg);
+    }
+    .business-review-inner p{
+    margin-top: -15px;
+    }
+    .business-review-inner b
+    {
+    padding-top:10px;
+        display: inline-block;
+    }
+    .solution_client
+    {
+        margin-bottom: 40px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .product_portfolio h2 {
+    color: #000;
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 0px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.product_portfolio
+{
+   
+     margin-top: 60px;
+    margin-bottom: 20px;
+
+}
+
+.product_portfolio_single
+{
+    width: 22.7%;
+    padding: 20px 30px;
+    margin-right: 3%;
+    border-top: 5px solid #0DA3C4;
+    box-shadow: 0px 0px 5px #0000002b;
+    background-color: #fff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.fet_sec
+{
+    margin-top: 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    background-color: #F7F7F7;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.solution_inf_full .solution_inf_full_left
+{
+    width: 70%;
+}
+.solution_inf_full .solution_inf_full_right
+{
+    width: 30%;
+}
+.product_portfolio_single:nth-child(4n)
+{
+    margin-right: 0px;
+}
+.product_portfolio_single p
+{
+    font-size: 18px;
+    color: #000;
+    font-weight: 600;
+}
+.values
+{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+.blog a
+{
+    width: 31%;
+    margin-right: 3%;
+}
+.blog a:last-child
+{
+    margin-right: 0px;
+}
+.g2
+{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.gallery
+{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.gallery h2
+{
+        color: #0DA3C4;
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 0px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+.gallery_single
+{
+    width: 31%;
+    margin-right: 3%
+}
+.gallery_single:last-child
+{
+    margin-right: 0px;
+}
+.ebooks
+{
+
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.ebooks_single
+{
+    width: 40%;
+    text-align: center;
+}
+.ebooks_single a
+{
+display: block;
+text-decoration: none;
+}
+.ebooks_single button
+{
+    background: #0DA3C4;
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 25px;
+    border: 0px;
+    font-weight: 600;
+}
+.solution_stat .solution_stat_single
+{
+width: 25%;
+margin: 0px;
+padding: 0px;
+}
+.solution_stat .solution_stat_single h3
+{
+    line-height: 24px;
+}
+.h_new_business_single h3
+{
+    font-weight: 600!important;
+}
+.ebooks h2
+    {
+     color: #fff;
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 0px;
+    text-align: center;
+    margin-bottom: 40px;
+    }
+.client_img_new {
+    width: 25%!important;
+    position: relative;
+}
+.h_new_clients .flexible
+{
+    width: 70%!important;
+    box-shadow: unset!important;
+}
+.h_new_clients .client_text_2 p
+{
+    padding: 0px!important
+}
+.client_text_new {
+     width: 100%!important; 
+     left: 0!important; 
+     bottom: 0px!important; 
+}
+.client_text_2 {
+    width: 75%!important;
+    text-align: left!important;
+    padding-left: 25px!important;
+    align-self: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+#myModalebook .modal-title
+{
+    margin-bottom: 0;
+}
+#myModalebook .col-md-12
+{
+    padding: 0;
+}
+#myModalebook input[type=text], #myModalebook input[type=email] {
+    border: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid #bbb;
+    font-size: 16px;
+    background: unset;
+    margin-bottom: 15px;
+}
+#myModalebook textarea {
+    border: 0px;
+    border-radius: 0px;
+    box-shadow: none;
+    border-bottom: 1px solid #bbb;
+    resize: none;
+    font-size: 16px;
+    background: unset;
+    margin-bottom: 15px;
+}
+#myModalebook input[type=submit]
+{
+    margin-bottom: 15px;
+}
+.solution_client
+{
+    text-align: center;
+}
+.h_new_business_single {
+    width: 17.6%;
+    margin-right: 3%;
+    font-size: 17px;
+    margin-top: 4%;
+}
+.h_new_business h2 {
+    color: #000;
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 0px;
+}
+.h_new_clients {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+}
+.h_new_clients h2 {
+    color: #000;
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 0px;
+    margin-bottom: 50px;
+}
+.h_new_clients .flexible {
+    width: 70%!important;
+    box-shadow: unset!important;
+    margin: 7px auto;
+    background: #fff;
+}
+.client_img_new {
+    width: 25%!important;
+    position: relative;
+}
+.client_text_2 {
+    width: 75%!important;
+    text-align: left!important;
+    padding-left: 25px!important;
+    align-self: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.h_new_clients .client_img_new img {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    width: auto!important;
+    display: inline-block!important;
+
+}
+.client_text_new {
+    width: 100%!important;
+    left: 0!important;
+    bottom: 0px!important;
+    position: absolute;
+    background: rgba(33, 85, 96, 0.87);
+}
+.h_new_clients h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #0DA3C4;
+    margin-bottom: 5px;
+}
+.h_new_clients h4 {
+    font-size: 16px;
+    margin-top: 2px;
+}
+.client_text_new h5, .client_text_new h4 {
+    color: #fff!important;
+}
+.h_new_clients img {
+    width: auto!important;
+    display: inline-block!important;
+    padding-bottom: 20px;
+    padding-top: 30px;
+}
+.h_new_clients .client_text_2 p {
+    text-align: left;
+    font-size: 15px;
+    padding: 0px;
+    margin: auto;
+    color: #000;
+    width: 100%;
+}
+.accelerate_cta_left {
+    width: 85%;
+    }
+    .accelerate_cta_left h2
+    {
+        text-align: center;
+    }
+    .accelerate_cta_right a
+    {
+            text-decoration: none;
+    color: #18b5d8;
+    font-weight: 700;
+    transform: translateY(-10px);
+    }
+    .accelerate_cta_left b{
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 58px;
+}
+.accelerate_cta_right
+{
+    align-self: unset;
+}
+.accelerate_cta, #particle2, .accelerate_cta_inner
+{
+height: 300px
+}
+@media screen and (max-width:1200px)
+{
+    .h_new_business_single {
+    width: 30.3%;
+    margin-right: 3%;
+}
+    .telecom_banner, .telecom_management, .gallery, .product_portfolio,.fet_sec, header, .h_new_business, .solution_client, .h_new_clients
+    {
+        padding-left: 15px!important;
+        padding-right: 15px!important;
+    }
+}
+@media screen and (max-width:991px)
+{
+ /*   .h_new_business_single {
+    width: 47.5%;
+    margin-right: 5%;
+}*/
+    .h_new_clients .flexible {
+    width: 95%!important;
+}
+    .h_new_clients .owl-nav .owl-prev span {
+    left: 0px!important;
+    top: 28%!important;
+}
+.h_new_clients .owl-nav .owl-next span {
+    right: 0px!important;
+    top: 28%!important;
+}
+    .telecom_banner_right 
+{
+    width: 350px;
+}
+    .solution_client>div div
+    {
+        width: 31%;
+    }
+    .product_portfolio_single
+    {
+        width: 48%;
+        margin-right: 4%;
+    }
+    .product_portfolio_single:nth-child(2n)
+    {
+        margin-right: 0px;
+    }
+}
+@media screen and (max-width:767px)
+{
+    #myModalbook .modal-header
+{
+background-image: unset!important;
+background-color: #5970e4;
+}
+    #myModalbook input[type=submit]
+    {
+        margin-bottom: 20px;
+    }
+    #myModalbook .modal-content
+    {
+        float: none;
+    }
+
+     #myModalbook .col-md-12 
+    {
+       
+           margin-bottom: 0px
+    }
+    
+    #myModalbook .col-md-12 .col-md-6
+    {
+        padding: 0px!important;
+ margin-bottom: 15px;
+    }
+    #myModalbook .col-md-12:nth-child(5), #myModalbook .col-md-12:nth-child(6)
+    {
+    margin-bottom: 15px;
+    }
+    .hall_ticket
+    {
+        padding-top: 30px!important;
+        padding-bottom: 20px;
+    }
+    .telecom_banner_left
+    {
+        transform: translateY(0);
+    }
+    .accelerate_cta_left b, .telecom_banner_left p
+    {
+        font-size: 30px!important
+    }
+    .solution_client h2
+    {
+        width: 100%
+    }
+    .telecom_banner_right .col-md-12 
+    {
+       
+           margin-bottom: 0px
+    }
+
+    .telecom_banner_right .col-md-12 .col-md-6
+    {
+        padding: 0px!important;
+ margin-bottom: 15px;
+    }
+    .telecom_banner_right .col-md-12:nth-child(5), .telecom_banner_right .col-md-12:nth-child(6)
+    {
+    margin-bottom: 15px;
+    }
+    .client_img_new {
+    width: 100%!important;
+}
+.client_text_2
+{
+    width: 100%!important
+}
+    h2
+    {
+        font-size: 30px!important
+    }
+    .fet_sec h2
+    {
+        width: 100%;
+    }
+    header img
+    {
+        width: 100px;
+    }
+    .solution_client h3
+    {
+        width: 100%;
+    }
+    .solution_client>div div
+    {
+        width: 50%
+    }
+    .solution_stat .solution_stat_single
+    {
+        width: 50%;
+        margin-right: 0px;
+    }
+    .gallery_single
+    {
+        width: 50%;
+        margin-right: 0px
+    }
+    .values
+    {
+        flex-direction: column;
+}
+     .blog a
+    {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .business-review-inner
+    {
+        width: auto;
+    }
+    .telecom_banner
+    {
+        display: block;
+    }
+    .telecom_banner_left
+    {
+        width: 100%;
+        text-align: center;
+    }
+    .telecom_banner_right
+    {
+        width: 100%;
+    }
+    .ebooks_single
+    {
+        width: 50%
+    }
+
+    .solution_inf_full_left
+    {
+        width: 100%!important;
+    }
+    .solution_inf_full_right
+    {
+          width: 100%!important;
+    }
+}
+@media screen and (max-width:500px)
+{
+    .h_new_business_single {
+    width: 50%;
+    margin-right: 0%!important;
+    margin-bottom: 40px;
+}
+.h_new_business_single h3
+{
+    font-size: 15px;
+}
+.h_new_business_single img
+{
+    width: 130px;
+}
+    .solution_client img
+    {
+        width: 100px!important
+    }
+    .telecom_banner_right label
+    {
+        width: 100%;
+    }
+
+    .gallery_single
+    {
+        width: 100%;
+    }
+    .product_portfolio_single
+    {
+        width: 100%;
+        margin-right: 0px;
+    }
+    .ebooks_single
+    {
+        width: 100%;
+        margin-bottom: 50px;
+    }
+}
