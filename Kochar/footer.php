@@ -50,7 +50,7 @@
                 <li> <a href="<?php echo esc_url( home_url( '/' ) ); ?>our-business/">Our Company</a></li>
                 <li><a href="<?php echo esc_url( home_url( '/' ) ); ?>career/">Careers</a></li>
                 <li> <a href="<?php echo esc_url( home_url( '/' ) ); ?>contact-us">Contact Us</a></li>
-				<li> <a href="https://kocharfoundation.org/" target="_blank">CSR Initiative</a></li>
+				<li> <a href="https://kocharfoundation.org/" target="_blank">CSR Initiatives</a></li>
             </ul>
         </div>
        
