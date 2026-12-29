@@ -313,7 +313,7 @@ a
 
                 <li><a href="<?php echo home_url(); ?>/contact/">Contact Us</a></li>
 
-				<li><a href="https://kocharfoundation.org/" target="_blank">CSR Initiatives</a></li>
+				<li><a href="https://kocharfoundation.org/" target="_blank">CSR Initiative</a></li>
 
             </ul>
 
